@@ -1,6 +1,7 @@
 """Build one JSON record per claim from the hurricane claims workbook.
 
-Reads the workbook with Docling and writes records/<claim_id>.json.
+Reads the workbook with Docling and writes records/<claim_id>.json, plus
+records/flagged_claims.json listing every claim with at least one flag.
 
 The workbook has a single sheet where each row already holds the claim form,
 its photo notes and its handler queue, so photo notes are taken from the
@@ -26,6 +27,7 @@ from docling.document_converter import DocumentConverter
 ROOT = Path(__file__).resolve().parent.parent
 WORKBOOK = ROOT / "data" / "liberty_mutual_gulf_hurricane_claims_sample_200.xlsx"
 RECORDS_DIR = ROOT / "records"
+FLAGGED_LIST = RECORDS_DIR / "flagged_claims.json"
 EXPECTED_COUNT = 181
 
 FORM_FIELDS = [
@@ -243,6 +245,10 @@ def build_records(rows):
     return records
 
 
+def write_json(path, data):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def main():
     records = build_records(read_rows())
     if len(records) != EXPECTED_COUNT:
@@ -250,18 +256,25 @@ def main():
 
     RECORDS_DIR.mkdir(exist_ok=True)
     for claim_id, record in records.items():
-        path = RECORDS_DIR / f"{claim_id}.json"
-        path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        write_json(RECORDS_DIR / f"{claim_id}.json", record)
 
-    on_disk = len(list(RECORDS_DIR.glob("*.json")))
+    on_disk = len([p for p in RECORDS_DIR.glob("*.json") if p != FLAGGED_LIST])
     if on_disk != EXPECTED_COUNT:
-        raise SystemExit(f"Expected {EXPECTED_COUNT} files in records/, found {on_disk}.")
+        raise SystemExit(f"Expected {EXPECTED_COUNT} claim files in records/, found {on_disk}.")
+
+    flagged = [
+        {"claim_id": claim_id, "flags": record["flags"]}
+        for claim_id, record in records.items()
+        if record["flags"]
+    ]
+    write_json(FLAGGED_LIST, flagged)
 
     counts = defaultdict(int)
     for record in records.values():
         for flag in record["flags"]:
             counts[flag] += 1
     print(f"Wrote {on_disk} records to {RECORDS_DIR.relative_to(ROOT)}/")
+    print(f"Listed {len(flagged)} flagged claims in {FLAGGED_LIST.relative_to(ROOT)}")
     for flag, count in sorted(counts.items()):
         print(f"  {flag}: {count}")
     print(f"  Lake Charles spelling fixed: {sum(bool(r['original_values']) for r in records.values())}")

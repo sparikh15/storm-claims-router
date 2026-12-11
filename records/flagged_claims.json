@@ -1,0 +1,1772 @@
+[
+  {
+    "claim_id": "LM-GC-0001",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0006",
+          "LM-GC-0132"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0002",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0025"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0003",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0051",
+          "LM-GC-0087"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0004",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0006",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0001",
+          "LM-GC-0132"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0008",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0031",
+          "LM-GC-0119",
+          "LM-GC-0157"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0009",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Form status is 'Relocated - hotel' but the description suggests: Relocated - with family."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0035",
+          "LM-GC-0133"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0010",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0178"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0011",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Occupancy is Unknown on the form."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0012",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0034",
+          "LM-GC-0083"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0013",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0054",
+          "LM-GC-0085",
+          "LM-GC-0110",
+          "LM-GC-0114",
+          "LM-GC-0173"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0014",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0149"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0015",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0089",
+          "LM-GC-0153"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0017",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0172"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0018",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0045"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0019",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0049",
+          "LM-GC-0154"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0020",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0078",
+          "LM-GC-0101",
+          "LM-GC-0148",
+          "LM-GC-0166"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0022",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Occupancy is Unknown on the form."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0071",
+          "LM-GC-0128"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0023",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0131"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0024",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0036"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0025",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0002"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0026",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0047",
+          "LM-GC-0150",
+          "LM-GC-0170"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0027",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0040",
+          "LM-GC-0181"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0030",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Occupancy is Unknown on the form."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0048"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0031",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0008",
+          "LM-GC-0119",
+          "LM-GC-0157"
+        ]
+      },
+      "property_address_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0056"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0032",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0058",
+          "LM-GC-0146"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0033",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0151"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0034",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0012",
+          "LM-GC-0083"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0035",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      },
+      "occupancy_issue": {
+        "reason": "Form status is 'Staying in home' but the description suggests: Not staying inside the home."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0009",
+          "LM-GC-0133"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0036",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Occupancy is Unknown on the form."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0024"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0037",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0038",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0130"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0039",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0096"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0040",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0027",
+          "LM-GC-0181"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0041",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "detail_conflict",
+        "reason": "Form says the siding is damaged; photos show it intact."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0042",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0176"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0043",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0061",
+          "LM-GC-0092"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0045",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0018"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0047",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Occupancy is Unknown on the form."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0026",
+          "LM-GC-0150",
+          "LM-GC-0170"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0048",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0030"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0049",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0019",
+          "LM-GC-0154"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0050",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0122",
+          "LM-GC-0140"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0051",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      },
+      "occupancy_issue": {
+        "reason": "Form status is 'Staying in home' but the description suggests: Not staying inside the home."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0003",
+          "LM-GC-0087"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0054",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0013",
+          "LM-GC-0085",
+          "LM-GC-0110",
+          "LM-GC-0114",
+          "LM-GC-0173"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0056",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0144"
+        ]
+      },
+      "property_address_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0031"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0057",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0147"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0058",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0032",
+          "LM-GC-0146"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0059",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0115",
+          "LM-GC-0145"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0060",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0061",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0043",
+          "LM-GC-0092"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0068",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0104"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0069",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0158"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0071",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0022",
+          "LM-GC-0128"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0072",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0180"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0073",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0138",
+          "LM-GC-0159"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0075",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0076",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0091",
+          "LM-GC-0175"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0077",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "detail_conflict",
+        "reason": "Form says daylight shows through the roof; photos show no exposed decking."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0078",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0020",
+          "LM-GC-0101",
+          "LM-GC-0148",
+          "LM-GC-0166"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0079",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "detail_conflict",
+        "reason": "Form says the garage is damaged; photos show the garage roof intact."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0125"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0080",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0127",
+          "LM-GC-0171"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0082",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "property_address_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0167"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0083",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0012",
+          "LM-GC-0034"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0085",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0013",
+          "LM-GC-0054",
+          "LM-GC-0110",
+          "LM-GC-0114",
+          "LM-GC-0173"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0086",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0136",
+          "LM-GC-0169"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0087",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0003",
+          "LM-GC-0051"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0088",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0089",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0015",
+          "LM-GC-0153"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0091",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0076",
+          "LM-GC-0175"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0092",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0043",
+          "LM-GC-0061"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0096",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0039"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0098",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0165"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0099",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "detail_conflict",
+        "reason": "Form says rain got inside; photos show a dry interior with no staining."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0113"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0101",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0020",
+          "LM-GC-0078",
+          "LM-GC-0148",
+          "LM-GC-0166"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0102",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0104",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0068"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0107",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Form status is 'Relocated - shelter' but the description suggests: Relocated - with family."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0121"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0109",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0129"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0110",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0013",
+          "LM-GC-0054",
+          "LM-GC-0085",
+          "LM-GC-0114",
+          "LM-GC-0173"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0112",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0142"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0113",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0099"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0114",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0013",
+          "LM-GC-0054",
+          "LM-GC-0085",
+          "LM-GC-0110",
+          "LM-GC-0173"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0115",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0059",
+          "LM-GC-0145"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0119",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0008",
+          "LM-GC-0031",
+          "LM-GC-0157"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0121",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0107"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0122",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0050",
+          "LM-GC-0140"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0123",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0124",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0152"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0125",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0079"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0126",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0136"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0127",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0080",
+          "LM-GC-0171"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0128",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0022",
+          "LM-GC-0071"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0129",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0109"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0137"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0130",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0038"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0131",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0023"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0138"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0132",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0001",
+          "LM-GC-0006"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0133",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0009",
+          "LM-GC-0035"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0134",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0139"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0136",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0086",
+          "LM-GC-0169"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0126"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0137",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0129"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0138",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0073",
+          "LM-GC-0159"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0131"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0139",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0134"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0140",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0050",
+          "LM-GC-0122"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0147"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0141",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0150"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0142",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0112"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0151"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0143",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0152"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0144",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0056"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0145",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0059",
+          "LM-GC-0115"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0146",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0032",
+          "LM-GC-0058"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0147",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0057"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0140"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0148",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0020",
+          "LM-GC-0078",
+          "LM-GC-0101",
+          "LM-GC-0166"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0149",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0014"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0150",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0026",
+          "LM-GC-0047",
+          "LM-GC-0170"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0141"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0151",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0033"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0142"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0152",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0124"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0143"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0153",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0015",
+          "LM-GC-0089"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0165"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0154",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0019",
+          "LM-GC-0049"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0166"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0155",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0168"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0156",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0169"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0157",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0008",
+          "LM-GC-0031",
+          "LM-GC-0119"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0171"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0158",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Occupancy is Unknown on the form."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0069"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0172"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0159",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0073",
+          "LM-GC-0138"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0173"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0160",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0174"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0161",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0175"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0162",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0176"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0163",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0178"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0164",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0179"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0165",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0098"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0153"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0166",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0020",
+          "LM-GC-0078",
+          "LM-GC-0101",
+          "LM-GC-0148"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0154"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0167",
+    "flags": {
+      "property_address_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0082"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0168",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0155"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0169",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0086",
+          "LM-GC-0136"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0156"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0170",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_overstates_damage",
+        "reason": "Form describes severe damage; photos show the home itself intact."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0026",
+          "LM-GC-0047",
+          "LM-GC-0150"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0171",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0080",
+          "LM-GC-0127"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0157"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0172",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0017"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0158"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0173",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0013",
+          "LM-GC-0054",
+          "LM-GC-0085",
+          "LM-GC-0110",
+          "LM-GC-0114"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0159"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0174",
+    "flags": {
+      "occupancy_issue": {
+        "reason": "Occupancy is Unknown on the form."
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0160"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0175",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0076",
+          "LM-GC-0091"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0161"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0176",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0042"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0162"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0178",
+    "flags": {
+      "form_photo_mismatch": {
+        "type": "form_understates_damage",
+        "reason": "Form describes limited damage; photos show serious or unsafe damage."
+      },
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0010"
+        ]
+      },
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0163"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0179",
+    "flags": {
+      "policy_number_repeated": {
+        "other_claim_ids": [
+          "LM-GC-0164"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0180",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0072"
+        ]
+      }
+    }
+  },
+  {
+    "claim_id": "LM-GC-0181",
+    "flags": {
+      "photo_notes_ref_reused": {
+        "other_claim_ids": [
+          "LM-GC-0027",
+          "LM-GC-0040"
+        ]
+      }
+    }
+  }
+]
