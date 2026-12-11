@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0007",
+  "policy_number": "LM-POL-4820027",
+  "date_filed": "2026-10-28",
+  "property_address": "804 Bayou Rd, Houma, LA 70360",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Water came up to the floor in the living area and has not drained after two days. The trailer is sitting lower on one side and we cannot stay in it.",
+  "estimated_loss": 112000,
+  "photo_notes_ref": "FPN-0058",
+  "field_photo_notes": "Photos show standing water inside the home and a collapsed section of floor near the back door. Structure is unsafe to enter and the unit has shifted off its blocks.",
+  "inspection_date": "2026-11-01",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

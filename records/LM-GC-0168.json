@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0168",
+  "policy_number": "LM-POL-4820189",
+  "date_filed": "2026-11-01",
+  "property_address": "2218 Magnolia Ave, Pascagoula, MS 39567",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Just some minor damage from the wind, a few things off the roof and a bit of water on the carpet. We are still staying in the house and it seems fine to us.",
+  "estimated_loss": 3100,
+  "photo_notes_ref": "FPN-0172",
+  "field_photo_notes": "Photos show roof decking open over two bedrooms with sky visible from inside and wet insulation hanging down. Rooms marked unsafe to enter. Not safe to occupy until the roof is tarped.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0155"
+      ]
+    }
+  },
+  "original_values": {}
+}

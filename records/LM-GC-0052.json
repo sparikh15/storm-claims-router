@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0052",
+  "policy_number": "LM-POL-4820072",
+  "date_filed": "2026-10-30",
+  "property_address": "3120 Robert E Lee Blvd, New Orleans, LA 70122",
+  "county": "Orleans Parish",
+  "state": "LA",
+  "property_type": "Townhouse",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Water came in through the front windows and sat in the living room and kitchen for two days. Floors are soft and the drywall is coming off the lower walls.",
+  "estimated_loss": 36000,
+  "photo_notes_ref": "FPN-0060",
+  "field_photo_notes": "Photos show wet drywall to about 24 inches on the lower walls of living room and kitchen and floor planks warped in both rooms. Roof and exterior envelope appear intact.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0094",
+  "policy_number": "LM-POL-4820121",
+  "date_filed": "2026-11-07",
+  "property_address": "1880 Louisiana Ave, Metairie, LA 70001",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Walls are cracked and the house is not safe to be in. We are staying with family until someone can look at it.",
+  "estimated_loss": 148200,
+  "photo_notes_ref": "FPN-0174",
+  "field_photo_notes": "Photos show roof gone over two bedrooms with sky visible from inside and wall plaster cracked through. Not safe to occupy and needs emergency tarp now.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

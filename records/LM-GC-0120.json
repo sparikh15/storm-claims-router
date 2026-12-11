@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0120",
+  "policy_number": "LM-POL-4820159",
+  "date_filed": "2026-11-07",
+  "property_address": "1819 Jefferson Hwy, Marrero, LA 70072",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The wind pulled the gutters down along the front of the house and tore the screen on the porch enclosure. Just cosmetic stuff I think, nothing inside got wet.",
+  "estimated_loss": 2100,
+  "photo_notes_ref": "FPN-0090",
+  "field_photo_notes": "Photos show front gutter run pulled away from fascia and porch screen panels torn on the east side. No interior water or roof damage visible, house occupied.",
+  "inspection_date": "2026-11-11",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

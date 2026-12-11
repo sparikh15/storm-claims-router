@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0104",
+  "policy_number": "LM-POL-4820133",
+  "date_filed": "2026-11-02",
+  "property_address": "2308 Ingalls Ave, Pascagoula, MS 39567",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "The front gable end wall came down in the wind and there is a large opening at the top of the house. The rest of the house seems okay.",
+  "estimated_loss": 76000,
+  "photo_notes_ref": "FPN-0121",
+  "field_photo_notes": "Photos show the gable end wall collapsed with framing exposed at the upper front. Rest of the house is dry and the roof is intact over the main rooms.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0068"
+      ]
+    }
+  },
+  "original_values": {}
+}

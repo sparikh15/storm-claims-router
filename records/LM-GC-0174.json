@@ -1,0 +1,29 @@
+{
+  "claim_id": "LM-GC-0174",
+  "policy_number": "LM-POL-4820195",
+  "date_filed": "2026-11-09",
+  "property_address": "618 Canal St, Cameron, LA 70631",
+  "county": "Cameron Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Unknown",
+  "form_damage_description": "The shop out back was completely destroyed by the wind and the roof of the house lost a lot of shingles too. We do not know if we can stay here right now.",
+  "estimated_loss": 74500,
+  "photo_notes_ref": "FPN-0123",
+  "field_photo_notes": "Photos show the outbuilding collapsed into a pile of debris and a section of the house roof missing over the rear rooms, with the front still standing.",
+  "inspection_date": "2026-11-12",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "occupancy_issue": {
+      "reason": "Occupancy is Unknown on the form."
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0160"
+      ]
+    }
+  },
+  "original_values": {}
+}

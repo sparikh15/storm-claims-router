@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0161",
+  "policy_number": "LM-POL-4820196",
+  "date_filed": "2026-10-28",
+  "property_address": "1725 Azalea Rd, Mobile, AL 36693",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "A roof panel peeled off in the storm and the wind got under the skirting. Family has taken us in for now until repairs are started.",
+  "estimated_loss": 46200,
+  "photo_notes_ref": "FPN-0185",
+  "field_photo_notes": "Photos show torn skirting along the north side and one wall panel missing from the left end. Roof edge damaged but home still standing and anchored.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0175"
+      ]
+    }
+  },
+  "original_values": {}
+}

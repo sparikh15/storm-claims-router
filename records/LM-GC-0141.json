@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0141",
+  "policy_number": "LM-POL-4820182",
+  "date_filed": "2026-11-14",
+  "property_address": "723 Capitol St, Houma, LA 70360",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A few shingles came off near the edge and the shed door got torn off its hinges. Nothing that stops us living here.",
+  "estimated_loss": 5400,
+  "photo_notes_ref": "FPN-0075",
+  "field_photo_notes": "Photos show cosmetic damage only: a few missing shingles at the eave and the shed door hanging. Roof and interior appear intact.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0150"
+      ]
+    }
+  },
+  "original_values": {}
+}

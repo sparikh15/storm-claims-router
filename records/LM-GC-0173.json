@@ -1,0 +1,35 @@
+{
+  "claim_id": "LM-GC-0173",
+  "policy_number": "LM-POL-4820194",
+  "date_filed": "2026-11-07",
+  "property_address": "2740 Bienville Blvd, Ocean Springs, MS 39564",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "A limb from the big oak in the yard came down during the storm and went through the bedroom wall. We have moved in with my sister until it is fixed.",
+  "estimated_loss": 22700,
+  "photo_notes_ref": "FPN-0144",
+  "field_photo_notes": "Photos show a contained opening in the bedroom wall where the limb entered, with the roof intact over that room and no water staining visible.",
+  "inspection_date": "2026-11-11",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0013",
+        "LM-GC-0054",
+        "LM-GC-0085",
+        "LM-GC-0110",
+        "LM-GC-0114"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0159"
+      ]
+    }
+  },
+  "original_values": {}
+}

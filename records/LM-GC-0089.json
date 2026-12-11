@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0089",
+  "policy_number": "LM-POL-4820115",
+  "date_filed": "2026-11-04",
+  "property_address": "3380 Ferry Rd, Cameron, LA 70631",
+  "county": "Cameron Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Mobile home moved off its blocks in the wind and the floor feels like it is sinking on one side. Doors will not close right.",
+  "estimated_loss": 124700,
+  "photo_notes_ref": "FPN-0166",
+  "field_photo_notes": "Photos show floor framing cracked under the living room and skirting torn away on the north side. Home shifted about a foot off blocks and is not safe to enter.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0015",
+        "LM-GC-0153"
+      ]
+    }
+  },
+  "original_values": {}
+}

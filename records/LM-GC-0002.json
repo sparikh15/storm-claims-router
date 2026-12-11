@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0002",
+  "policy_number": "LM-POL-4820002",
+  "date_filed": "2026-10-28",
+  "property_address": "612 Bayou Rd, Houma, LA 70360",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The wind pulled some of the siding loose on the side of the trailer. We are still living here and everything inside is fine, just want it looked at.",
+  "estimated_loss": 3900,
+  "photo_notes_ref": "FPN-0064",
+  "field_photo_notes": "Photos show skirting panels torn away along the east side and one section of gutter hanging. Roof, walls and tie-downs intact; no interior damage seen.",
+  "inspection_date": "2026-10-31",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0025"
+      ]
+    }
+  },
+  "original_values": {}
+}

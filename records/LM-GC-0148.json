@@ -1,0 +1,33 @@
+{
+  "claim_id": "LM-GC-0148",
+  "policy_number": "LM-POL-4820180",
+  "date_filed": "2026-11-04",
+  "property_address": "2214 Pass Rd, Biloxi, MS 39531",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Just a little damage a few shingles and some wet spots on the ceiling. We are not worried and are staying in the house while it dries out.",
+  "estimated_loss": 4800,
+  "photo_notes_ref": "FPN-0158",
+  "field_photo_notes": "Photos show roof decking gone over two bedrooms with sky visible from inside and rafters exposed. Standing water on the floor below. Not safe to occupy.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0020",
+        "LM-GC-0078",
+        "LM-GC-0101",
+        "LM-GC-0166"
+      ]
+    }
+  },
+  "original_values": {}
+}

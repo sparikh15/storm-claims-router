@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0116",
+  "policy_number": "LM-POL-4820155",
+  "date_filed": "2026-10-28",
+  "property_address": "905 Beach Blvd, Waveland, MS 39576",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "The surge came up through the ground floor and everything down there is ruined. No power and no running water since the storm, and I don't think anyone should be in it.",
+  "estimated_loss": 236000,
+  "photo_notes_ref": "FPN-0007",
+  "field_photo_notes": "Photos show ground floor gutted to studs, wet drywall and flooring removed, standing water marks at roughly four feet. Structure unsafe to occupy, no power or water service.",
+  "inspection_date": "2026-10-30",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

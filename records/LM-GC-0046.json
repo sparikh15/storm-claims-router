@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0046",
+  "policy_number": "LM-POL-4820066",
+  "date_filed": "2026-11-02",
+  "property_address": "1870 Scenic Hwy, Pensacola, FL 32503",
+  "county": "Escambia County",
+  "state": "FL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A large oak limb came down on the roof and went through into the attic. The hole is small but it is raining in the back room.",
+  "estimated_loss": 24500,
+  "photo_notes_ref": "FPN-0049",
+  "field_photo_notes": "Photos show a small hole in the roof where the limb struck and wet attic insulation below. Limb removed from site with decking intact around the opening.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

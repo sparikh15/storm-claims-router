@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0047",
+  "policy_number": "LM-POL-4820067",
+  "date_filed": "2026-11-03",
+  "property_address": "233 Harbor Dr, Panama City Beach, FL 32407",
+  "county": "Bay County",
+  "state": "FL",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Unknown",
+  "form_damage_description": "Wind took out some of the screens on the balcony and they are torn up. Gutter may be bent too but I have not checked it. Unit is fine otherwise.",
+  "estimated_loss": 4100,
+  "photo_notes_ref": "FPN-0177",
+  "field_photo_notes": "Photos show two balcony screens torn and a bent gutter run on the east side of the unit. Interior not photographed; no water staining visible from exterior.",
+  "inspection_date": "2026-11-08",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "occupancy_issue": {
+      "reason": "Occupancy is Unknown on the form."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0026",
+        "LM-GC-0150",
+        "LM-GC-0170"
+      ]
+    }
+  },
+  "original_values": {}
+}

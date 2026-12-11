@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0103",
+  "policy_number": "LM-POL-4820131",
+  "date_filed": "2026-11-05",
+  "property_address": "810 Thomas Dr Unit 14, Panama City, FL 32408",
+  "county": "Bay County",
+  "state": "FL",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "Wind blew out the balcony screens and the slider door glass is cracked. The unit has been empty since the storm and the owner is out of state.",
+  "estimated_loss": 8700,
+  "photo_notes_ref": "FPN-0182",
+  "field_photo_notes": "Photos show balcony screens missing, slider glass broken and water across the living room floor. Water stopped at the threshold and the rest of the unit is dry.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

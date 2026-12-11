@@ -1,0 +1,34 @@
+{
+  "claim_id": "LM-GC-0166",
+  "policy_number": "LM-POL-4820187",
+  "date_filed": "2026-10-28",
+  "property_address": "1907 Lakeshore Dr, Lake Charles, LA 70605",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "The wind shoved the mobile home off its blocks and it sits crooked now. Front door will not close and the walls are pulling apart. We are paying for a hotel room out of pocket until someone looks at it.",
+  "estimated_loss": 118600,
+  "photo_notes_ref": "FPN-0158",
+  "field_photo_notes": "Photos show the mobile home displaced off its piers, frame cracked at the rear corner, and floor sagging near the kitchen. Not safe for occupancy. Power disconnected at the meter.",
+  "inspection_date": "2026-11-02",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0020",
+        "LM-GC-0078",
+        "LM-GC-0101",
+        "LM-GC-0148"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0154"
+      ]
+    }
+  },
+  "original_values": {}
+}

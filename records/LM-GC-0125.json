@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0125",
+  "policy_number": "LM-POL-4820165",
+  "date_filed": "2026-11-09",
+  "property_address": "406 Hwy 1, Golden Meadow, LA 70357",
+  "county": "Lafourche Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Roof decking is gone over the back half of the house and you can see sky from the upstairs hall. The gable wall has a crack running top to bottom.",
+  "estimated_loss": 133000,
+  "photo_notes_ref": "FPN-0045",
+  "field_photo_notes": "Photos show roof decking missing over rear half, sky visible from inside, gable wall cracked. Front rooms dry; not safe to occupy until roof is closed.",
+  "inspection_date": "2026-11-13",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0079"
+      ]
+    }
+  },
+  "original_values": {}
+}

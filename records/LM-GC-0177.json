@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0177",
+  "policy_number": "LM-POL-4820198",
+  "date_filed": "2026-10-31",
+  "property_address": "2411 Dauphine St, New Orleans, LA 70117",
+  "county": "Orleans Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Water came up over the ground floor and has been sitting there for days, it reached the ceiling line in the front rooms. Our family is staying with relatives until someone says it is safe.",
+  "estimated_loss": 97200,
+  "photo_notes_ref": "FPN-0147",
+  "field_photo_notes": "Photos show standing water across the ground floor to the ceiling line, damp walls and rooms that appear unsafe to enter until the structure is assessed.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

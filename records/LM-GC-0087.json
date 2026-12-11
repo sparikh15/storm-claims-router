@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0087",
+  "policy_number": "LM-POL-4820113",
+  "date_filed": "2026-11-03",
+  "property_address": "2604 Seawall Blvd, Galveston, TX 77550",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Townhouse",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Roof lost panels on the end unit during the storm and water is coming into the upstairs bedroom. Tarp is on one corner but we need help soon.",
+  "estimated_loss": 66100,
+  "photo_notes_ref": "FPN-0191",
+  "field_photo_notes": "Photos show roof decking exposed over the end unit with a tarp on one corner and two shingle courses missing along the ridge. Structure not safe to occupy.",
+  "inspection_date": "2026-11-12",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0003",
+        "LM-GC-0051"
+      ]
+    }
+  },
+  "original_values": {}
+}

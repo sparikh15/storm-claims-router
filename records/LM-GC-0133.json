@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0133",
+  "policy_number": "LM-POL-4820174",
+  "date_filed": "2026-11-01",
+  "property_address": "3755 Calder Ave, Beaumont, TX 77706",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Water came through the ceilings in three rooms after the roof opened up over the hallway. We are at a hotel for now and want to know when we can return.",
+  "estimated_loss": 57000,
+  "photo_notes_ref": "FPN-0023",
+  "field_photo_notes": "Photos show ceiling drywall down in three rooms, roof opening over the hallway with visible sky, and wet insulation hanging. Framing appears sound, no sagging walls.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0009",
+        "LM-GC-0035"
+      ]
+    }
+  },
+  "original_values": {}
+}

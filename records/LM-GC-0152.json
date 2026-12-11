@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0152",
+  "policy_number": "LM-POL-4820184",
+  "date_filed": "2026-11-01",
+  "property_address": "702 Canal St, New Orleans, LA 70130",
+  "county": "Orleans Parish",
+  "state": "LA",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Water came through the ceiling in the upstairs bedroom after the storm and the carpet is soaked. We are staying at a hotel for now until someone can look at it.",
+  "estimated_loss": 8900,
+  "photo_notes_ref": "FPN-0098",
+  "field_photo_notes": "Photos show a ceiling stain over the living room and wet subfloor in one bedroom. Walls are dry, no roof exposure seen, and the rest of the unit looks sound.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0124"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0143"
+      ]
+    }
+  },
+  "original_values": {}
+}

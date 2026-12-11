@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0048",
+  "policy_number": "LM-POL-4820068",
+  "date_filed": "2026-11-05",
+  "property_address": "716 Cottage Hill Rd, Mobile, AL 36609",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Townhouse",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "The wall on the side of the unit moved and the ceiling in the back bedroom is sagging. We are staying at a hotel until someone looks at it.",
+  "estimated_loss": 58000,
+  "photo_notes_ref": "FPN-0088",
+  "field_photo_notes": "Photos show exterior wall bowed outward on the north side with sheathing lost at two bays and ceiling sag visible through an open gap. Roof line appears intact.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0030"
+      ]
+    }
+  },
+  "original_values": {}
+}

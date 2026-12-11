@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0028",
+  "policy_number": "LM-POL-4820048",
+  "date_filed": "2026-11-08",
+  "property_address": "5712 Gulfway Dr, Port Neches, TX 77651",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "The garage flooded up to my knees and the water has not fully drained. We are living with family in town until it dries out.",
+  "estimated_loss": 27900,
+  "photo_notes_ref": "FPN-0039",
+  "field_photo_notes": "Photos show wet drywall in the garage to about four feet with staining at the baseboard. Main living area is dry with no water in the kitchen or bedrooms.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

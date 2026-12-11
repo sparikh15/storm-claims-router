@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0117",
+  "policy_number": "LM-POL-4820156",
+  "date_filed": "2026-11-05",
+  "property_address": "6421 Dauphin Island Pkwy, Mobile, AL 36605",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Duplex",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Shingles came off the roof on both sides of the duplex and the soffit is torn up along the back. Inside seems dry and everything still has power.",
+  "estimated_loss": 14200,
+  "photo_notes_ref": "FPN-0188",
+  "field_photo_notes": "Photos show shingle loss across both units with exposed underlayment in patches, soffit panels torn at rear. Interiors dry, electrical service on, both units occupied.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

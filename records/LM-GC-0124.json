@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0124",
+  "policy_number": "LM-POL-4820164",
+  "date_filed": "2026-11-06",
+  "property_address": "4318 S Claiborne Ave, New Orleans, LA 70125",
+  "county": "Orleans Parish",
+  "state": "LA",
+  "property_type": "Townhouse",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Water came through the ceiling in the back bedroom and part of the ceiling fell in. The other rooms are dry and everything else still works.",
+  "estimated_loss": 19800,
+  "photo_notes_ref": "FPN-0098",
+  "field_photo_notes": "Photos show ceiling collapse in rear bedroom from roof leak, drywall debris on floor. Remaining rooms dry; power on, no structural concern noted.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0152"
+      ]
+    }
+  },
+  "original_values": {}
+}

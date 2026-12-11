@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0100",
+  "policy_number": "LM-POL-4820127",
+  "date_filed": "2026-11-02",
+  "property_address": "447 Camellia Dr, Biloxi, MS 39531",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Townhouse",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Several vinyl siding panels came loose on the back wall and one is hanging off. The rest of the house is fine and we are still living in it.",
+  "estimated_loss": 3400,
+  "photo_notes_ref": "FPN-0011",
+  "field_photo_notes": "Photos show vinyl siding torn from the rear wall over roughly 15 feet, with no damage to sheathing or interior walls. House intact.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0121",
+  "policy_number": "LM-POL-4820160",
+  "date_filed": "2026-10-29",
+  "property_address": "73 Marshall St, Cameron, LA 70631",
+  "county": "Cameron Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "Exterior wall collapsed onto the porch and the roof is sagging badly over the front rooms. We are at the parish shelter and cannot go back inside.",
+  "estimated_loss": 184000,
+  "photo_notes_ref": "FPN-0003",
+  "field_photo_notes": "Photos show exterior wall collapsed, roof sagging in center of structure, adjuster did not enter. Structure not safe to occupy; referred for emergency shelter.",
+  "inspection_date": "2026-10-31",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0107"
+      ]
+    }
+  },
+  "original_values": {}
+}

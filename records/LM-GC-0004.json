@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0004",
+  "policy_number": "LM-POL-4820004",
+  "date_filed": "2026-10-29",
+  "property_address": "1177 Beach Blvd, Biloxi, MS 39530",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Minor damage. Lost some shingles and a few things got wet but we are okay and staying in the house. Just need someone to come out.",
+  "estimated_loss": 96200,
+  "photo_notes_ref": "FPN-0008",
+  "field_photo_notes": "Photos show roof decking gone over the kitchen and two bedrooms, sky visible from inside, ceilings collapsed and standing water on the floors. Not safe to occupy.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    }
+  },
+  "original_values": {}
+}

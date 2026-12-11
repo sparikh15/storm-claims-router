@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0160",
+  "policy_number": "LM-POL-4820195",
+  "date_filed": "2026-11-11",
+  "property_address": "86 Marsh Rd, Galveston, TX 77551",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Townhouse",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "The roof is leaking into two rooms and the ceiling has brown stains. We moved to a hotel because the bedroom ceiling looks like it could fall.",
+  "estimated_loss": 21700,
+  "photo_notes_ref": "FPN-0151",
+  "field_photo_notes": "Photos show a blue tarp over the damaged section of roof and a water stain on the bedroom ceiling below. Interior dry at time of inspection.",
+  "inspection_date": "2026-11-15",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0174"
+      ]
+    }
+  },
+  "original_values": {}
+}

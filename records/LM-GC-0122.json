@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0122",
+  "policy_number": "LM-POL-4820162",
+  "date_filed": "2026-11-08",
+  "property_address": "1206 Procter St, Port Arthur, TX 77640",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Water came up to the windows in the trailer and has not drained. The floor is soft in the kitchen and there is a bad smell that will not go away.",
+  "estimated_loss": 104000,
+  "photo_notes_ref": "FPN-0054",
+  "field_photo_notes": "Photos show floodwater line at about four feet on interior walls, soaked flooring, visible mold at wall base. Power and water not restored; unit uninhabitable.",
+  "inspection_date": "2026-11-12",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0050",
+        "LM-GC-0140"
+      ]
+    }
+  },
+  "original_values": {}
+}

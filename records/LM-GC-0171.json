@@ -1,0 +1,32 @@
+{
+  "claim_id": "LM-GC-0171",
+  "policy_number": "LM-POL-4820192",
+  "date_filed": "2026-11-05",
+  "property_address": "3316 Airline Hwy, Metairie, LA 70001",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "The north exterior wall fell in during the wind and the roof is open above it. Nobody has been living in the house since the storm. We have not been able to get inside because it looks dangerous.",
+  "estimated_loss": 128900,
+  "photo_notes_ref": "FPN-0152",
+  "field_photo_notes": "Photos show the north exterior wall collapsed to the foundation with rafters exposed and roof open over two rooms. Structure unsafe to enter. Site fenced off pending engineer review.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0080",
+        "LM-GC-0127"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0157"
+      ]
+    }
+  },
+  "original_values": {}
+}

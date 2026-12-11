@@ -1,0 +1,32 @@
+{
+  "claim_id": "LM-GC-0026",
+  "policy_number": "LM-POL-4820046",
+  "date_filed": "2026-11-07",
+  "property_address": "1139 Ashbury Dr, Pascagoula, MS 39567",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Minor damage from the storm; mostly a few things knocked over in the yard. We are staying put and it is livable as far as we can tell.",
+  "estimated_loss": 4200,
+  "photo_notes_ref": "FPN-0177",
+  "field_photo_notes": "Photos show roof decking exposed over most of the rear half with sections gone entirely. Interior ceilings have collapsed in two rooms and the structure is unsafe to enter.",
+  "inspection_date": "2026-11-12",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0047",
+        "LM-GC-0150",
+        "LM-GC-0170"
+      ]
+    }
+  },
+  "original_values": {}
+}

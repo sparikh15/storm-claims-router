@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0097",
+  "policy_number": "LM-POL-4820124",
+  "date_filed": "2026-11-11",
+  "property_address": "880 Dauphin St, Mobile, AL 36602",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Wind lifted two sheets of shingles on the roof, and the rain got into the upstairs hall. The ceiling is stained now, and we have had a tarp put on the roof.",
+  "estimated_loss": 38100,
+  "photo_notes_ref": "FPN-0165",
+  "field_photo_notes": "Photos show a water stain on the hall ceiling and a tarp secured over the roof where two sheets of shingles lifted. Interior otherwise dry, power on.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

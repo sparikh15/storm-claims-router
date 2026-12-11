@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0019",
+  "policy_number": "LM-POL-4820039",
+  "date_filed": "2026-11-03",
+  "property_address": "706 Lakeshore Dr, Panama City, FL 32405",
+  "county": "Bay County",
+  "state": "FL",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Skirting came off the bottom of the trailer and part of the roof edge tore away in the wind. Water is getting in along one side now.",
+  "estimated_loss": 47200,
+  "photo_notes_ref": "FPN-0120",
+  "field_photo_notes": "Photos show lifted roof panels along the east side and a visible gap where the wall meets the roof line. Interior wet near the gap; unit not safe to stay in.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0049",
+        "LM-GC-0154"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0060",
+  "policy_number": "LM-POL-4820080",
+  "date_filed": "2026-10-31",
+  "property_address": "2500 Seawall Blvd, Galveston, TX 77550",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "Wind tore off part of the balcony railing and the glass doors on the balcony are cracked. The unit does not feel safe right now.",
+  "estimated_loss": 74500,
+  "photo_notes_ref": "FPN-0109",
+  "field_photo_notes": "Photos show partial roof loss over the top floor and an opening in the exterior wall on the balcony side. Unit not safe to occupy.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Major Structural",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    }
+  },
+  "original_values": {}
+}

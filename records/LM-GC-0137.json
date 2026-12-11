@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0137",
+  "policy_number": "LM-POL-4820169",
+  "date_filed": "2026-11-13",
+  "property_address": "628 Nichols Ave, Thibodaux, LA 70301",
+  "county": "Lafourche Parish",
+  "state": "LA",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Some screens tore off the porch and one gutter came loose on the side. Not much to it, we are still living here.",
+  "estimated_loss": 1800,
+  "photo_notes_ref": "FPN-0184",
+  "field_photo_notes": "Photos confirm torn screens on the screen porch and a loose gutter run on the side. No interior or roof damage visible in the images.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0129"
+      ]
+    }
+  },
+  "original_values": {}
+}

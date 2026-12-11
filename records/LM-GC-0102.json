@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0102",
+  "policy_number": "LM-POL-4820129",
+  "date_filed": "2026-11-01",
+  "property_address": "219 Westside Blvd, Houma, LA 70364",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Only some shingles missing and a little water came in. It's minor, nothing major, so we are staying put and waiting on the adjuster.",
+  "estimated_loss": 112000,
+  "photo_notes_ref": "FPN-0096",
+  "field_photo_notes": "Photos show the kitchen roof section gone with sky visible through the rafters and ceilings collapsed in the kitchen and hallway. Not safe to occupy.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    }
+  },
+  "original_values": {}
+}

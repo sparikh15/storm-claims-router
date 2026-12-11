@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0070",
+  "policy_number": "LM-POL-4820091",
+  "date_filed": "2026-11-07",
+  "property_address": "3390 Gates Blvd, Port Arthur, TX 77640",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Part of the roof over the back bedroom is damaged and I can see daylight in the attic. We put a tarp over it but it is still leaking when it rains.",
+  "estimated_loss": 52300,
+  "photo_notes_ref": "FPN-0170",
+  "field_photo_notes": "Photos show missing roof decking over the back bedroom and wet attic insulation below. Tarp is in place but the roof is not sealed and the attic is saturated.",
+  "inspection_date": "2026-11-13",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

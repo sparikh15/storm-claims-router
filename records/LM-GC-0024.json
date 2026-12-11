@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0024",
+  "policy_number": "LM-POL-4820044",
+  "date_filed": "2026-11-06",
+  "property_address": "2010 Second St, Cameron, LA 70631",
+  "county": "Cameron Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "The trailer roof got torn up and rain came in over the bed and the kitchen. The back wall looks like it is pushing in. We are staying with my sister for now.",
+  "estimated_loss": 102000,
+  "photo_notes_ref": "FPN-0140",
+  "field_photo_notes": "Photos show roof panels torn away with open sky visible from inside and the rear wall collapsed at the bottom plate. Unit not habitable and no shelter is currently in place.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0036"
+      ]
+    }
+  },
+  "original_values": {}
+}

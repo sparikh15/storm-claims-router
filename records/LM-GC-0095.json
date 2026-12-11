@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0095",
+  "policy_number": "LM-POL-4820122",
+  "date_filed": "2026-11-08",
+  "property_address": "293 Bayou Dr, Houma, LA 70363",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Townhouse",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Roof patch that we put on after the storm is failing now that it has rained. Water is coming through, and there is a stain on the bedroom ceiling. The tarp is still up on one section.",
+  "estimated_loss": 7900,
+  "photo_notes_ref": "FPN-0139",
+  "field_photo_notes": "Photos show a small water stain on the bedroom ceiling below the failing roof patch, and a blue tarp still covering one section of the roof. No other interior damage visible.",
+  "inspection_date": "2026-11-15",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

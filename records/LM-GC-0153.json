@@ -1,0 +1,32 @@
+{
+  "claim_id": "LM-GC-0153",
+  "policy_number": "LM-POL-4820186",
+  "date_filed": "2026-11-03",
+  "property_address": "1804 Market St, Pascagoula, MS 39567",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Duplex",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Form says one side of the building collapsed during the storm. We are still living in the other unit, but the wall between us is open to the weather.",
+  "estimated_loss": 67300,
+  "photo_notes_ref": "FPN-0166",
+  "field_photo_notes": "Photos show exterior wall gone on the north unit, interior framing exposed and ceiling sagging. The south unit appears intact but its shared wall needs bracing.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0015",
+        "LM-GC-0089"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0165"
+      ]
+    }
+  },
+  "original_values": {}
+}

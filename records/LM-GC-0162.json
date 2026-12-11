@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0162",
+  "policy_number": "LM-POL-4820197",
+  "date_filed": "2026-11-13",
+  "property_address": "2865 Canal Blvd, New Orleans, LA 70119",
+  "county": "Orleans Parish",
+  "state": "LA",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Screens are torn and the back railing came loose from the balcony. Nothing else is damaged that I can see and we are staying put.",
+  "estimated_loss": 2300,
+  "photo_notes_ref": "FPN-0173",
+  "field_photo_notes": "Photos show two torn window screens and a loose balcony railing on the rear side. No water intrusion and the unit is safe to occupy.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0176"
+      ]
+    }
+  },
+  "original_values": {}
+}

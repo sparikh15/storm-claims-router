@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0106",
+  "policy_number": "LM-POL-4820135",
+  "date_filed": "2026-11-06",
+  "property_address": "613 Jackson Ave, Ocean Springs, MS 39564",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Townhouse",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "One gutter pulled loose on the side and a couple of window screens got torn. Nothing else, we are fine and staying here.",
+  "estimated_loss": 2100,
+  "photo_notes_ref": "FPN-0030",
+  "field_photo_notes": "Photos confirm the gutter is detached on the north side and two window screens are torn. No roof or interior damage is visible and the house is intact.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

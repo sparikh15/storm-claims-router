@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0127",
+  "policy_number": "LM-POL-4820167",
+  "date_filed": "2026-11-11",
+  "property_address": "1130 E Gadsden St, Pensacola, FL 32501",
+  "county": "Escambia County",
+  "state": "FL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A few shingles blew up along the edge of the roof and the screen door was torn off its hinges. Nothing inside got wet that I can see.",
+  "estimated_loss": 1800,
+  "photo_notes_ref": "FPN-0152",
+  "field_photo_notes": "Photos show several lifted shingles at roof edge and screen door off hinges. No interior water damage visible; house habitable and power on.",
+  "inspection_date": "2026-11-15",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0080",
+        "LM-GC-0171"
+      ]
+    }
+  },
+  "original_values": {}
+}

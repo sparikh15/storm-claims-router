@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0045",
+  "policy_number": "LM-POL-4820065",
+  "date_filed": "2026-11-07",
+  "property_address": "448 Front St, Cameron, LA 70631",
+  "county": "Cameron Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "Floodwater came up to the floor level inside the unit and everything is ruined. We have had to leave for the shelter in town.",
+  "estimated_loss": 64500,
+  "photo_notes_ref": "FPN-0031",
+  "field_photo_notes": "Photos show a water line about four feet up the interior walls and one exterior wall gone at the rear. Floor soaked and unit cannot be occupied.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0018"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0009",
+  "policy_number": "LM-POL-4820029",
+  "date_filed": "2026-10-29",
+  "property_address": "512 Live Oak Dr, Biloxi, MS 39530",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "The sheeting on the north wall of the house peeled away in the wind and water got in through the gap. We have been staying with my sister since.",
+  "estimated_loss": 71500,
+  "photo_notes_ref": "FPN-0023",
+  "field_photo_notes": "Photos show exposed wall framing on the north side where sheathing was torn off. Tarp is secured over the opening and the interior wall is wet at the base.",
+  "inspection_date": "2026-11-02",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "occupancy_issue": {
+      "reason": "Form status is 'Relocated - hotel' but the description suggests: Relocated - with family."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0035",
+        "LM-GC-0133"
+      ]
+    }
+  },
+  "original_values": {}
+}

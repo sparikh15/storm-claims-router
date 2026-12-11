@@ -1,0 +1,33 @@
+{
+  "claim_id": "LM-GC-0157",
+  "policy_number": "LM-POL-4820192",
+  "date_filed": "2026-10-30",
+  "property_address": "442 Oak Ave, Gulfport, MS 39501",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A few shingles are missing from the roof and the wind blew some of the top ridge off. We think there might be a small leak in the attic but nothing big.",
+  "estimated_loss": 6400,
+  "photo_notes_ref": "FPN-0112",
+  "field_photo_notes": "Photos show ridge cap gone along most of the roofline and a small water stain on attic decking near the vent. Ceilings below are dry and the home is livable.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0008",
+        "LM-GC-0031",
+        "LM-GC-0119"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0171"
+      ]
+    }
+  },
+  "original_values": {}
+}

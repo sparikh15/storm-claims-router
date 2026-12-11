@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0123",
+  "policy_number": "LM-POL-4820163",
+  "date_filed": "2026-10-31",
+  "property_address": "1955 Pass Rd, Biloxi, MS 39531",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Wind tore through the yard like a freight train. Fence is flat, gutters are hanging and the whole side of the house looks wrecked.",
+  "estimated_loss": 5200,
+  "photo_notes_ref": "FPN-0167",
+  "field_photo_notes": "Photos show approximately 20 ft of privacy fence down and gutter bent on east side. House intact, roof and walls undamaged, safe to occupy.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    }
+  },
+  "original_values": {}
+}

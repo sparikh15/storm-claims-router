@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0144",
+  "policy_number": "LM-POL-4820176",
+  "date_filed": "2026-10-28",
+  "property_address": "212 Bayou Rd, Houma, LA 70360",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Roof is leaking over the back bedroom and some shingles blew off the north side. We are still living in the house but water is getting in when it rains.",
+  "estimated_loss": 58400,
+  "photo_notes_ref": "FPN-0143",
+  "field_photo_notes": "Photos show partial roof loss over the rear half of the house with decking exposed and a section of exterior wall sheathing torn away. Interior rooms dry and house livable.",
+  "inspection_date": "2026-10-31",
+  "handler_queue": "Major Structural",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0056"
+      ]
+    }
+  },
+  "original_values": {}
+}

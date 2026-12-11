@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0156",
+  "policy_number": "LM-POL-4820190",
+  "date_filed": "2026-11-05",
+  "property_address": "1880 Procter St, Port Arthur, TX 77640",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Most of the shingles blew off the roof and we have tarps on it now. The family took us in until the roof is fixed and the ceiling is safe again.",
+  "estimated_loss": 52800,
+  "photo_notes_ref": "FPN-0136",
+  "field_photo_notes": "Photos show partial decking exposed over two bedrooms and shingles gone across the south slope. Interior rooms still livable with tarp in place and power on.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0169"
+      ]
+    }
+  },
+  "original_values": {}
+}

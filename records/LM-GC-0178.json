@@ -1,0 +1,35 @@
+{
+  "claim_id": "LM-GC-0178",
+  "policy_number": "LM-POL-4820199",
+  "date_filed": "2026-11-04",
+  "property_address": "119 Pelican Ct, Fairhope, AL 36532",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A few shingles are missing across the front of the roof after the storm. We have been sleeping in the house and it still feels okay but we want it looked at.",
+  "estimated_loss": 46800,
+  "photo_notes_ref": "FPN-0189",
+  "field_photo_notes": "Photos show exposed roof decking above one bedroom at the front of the house where shingles are gone, with the rest of the roof largely intact.",
+  "inspection_date": "2026-11-08",
+  "handler_queue": "Major Structural",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0010"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0163"
+      ]
+    }
+  },
+  "original_values": {}
+}

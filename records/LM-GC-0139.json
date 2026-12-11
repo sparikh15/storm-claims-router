@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0139",
+  "policy_number": "LM-POL-4820175",
+  "date_filed": "2026-11-03",
+  "property_address": "7721 Bayou Rd, Larose, LA 70373",
+  "county": "Lafourche Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "The roof peeled back over the bedrooms and it is open to the sky. Rain came in all night and we moved to the shelter at the parish gym.",
+  "estimated_loss": 104000,
+  "photo_notes_ref": "FPN-0026",
+  "field_photo_notes": "Photos show roof panels peeled back over two bedrooms, sky visible through the framing and standing rainwater on the floor inside. Unsafe to occupy.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0134"
+      ]
+    }
+  },
+  "original_values": {}
+}

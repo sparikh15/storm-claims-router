@@ -1,0 +1,24 @@
+{
+  "claim_id": "LM-GC-0011",
+  "policy_number": "LM-POL-4820031",
+  "date_filed": "2026-10-30",
+  "property_address": "409 Magnolia Ln, Thibodaux, LA 70301",
+  "county": "Lafourche Parish",
+  "state": "LA",
+  "property_type": "Duplex",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Unknown",
+  "form_damage_description": "The one side of the duplex has shifted and there are big cracks in the foundation. Floors slope toward the kitchen. Not sure who to call first.",
+  "estimated_loss": 128000,
+  "photo_notes_ref": "FPN-0074",
+  "field_photo_notes": "Photos show a cracked foundation along the north wall and a sagging floor in the front unit. Unit appears to have shifted on the piers and is not safe to occupy.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "occupancy_issue": {
+      "reason": "Occupancy is Unknown on the form."
+    }
+  },
+  "original_values": {}
+}

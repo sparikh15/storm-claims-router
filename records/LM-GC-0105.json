@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0105",
+  "policy_number": "LM-POL-4820134",
+  "date_filed": "2026-11-03",
+  "property_address": "5519 Avenue S, Galveston, TX 77551",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A big live oak limb came down on the garage and went through the roof. There is a hole there, but the house itself is fine and we are still in it.",
+  "estimated_loss": 31000,
+  "photo_notes_ref": "FPN-0199",
+  "field_photo_notes": "Photos show the oak limb through the garage roof with a tarp over the opening. Main dwelling roof is sound and interior is dry; limb removal still pending.",
+  "inspection_date": "2026-11-08",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

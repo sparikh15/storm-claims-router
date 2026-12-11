@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0147",
+  "policy_number": "LM-POL-4820179",
+  "date_filed": "2026-10-29",
+  "property_address": "63 Front St, Galveston, TX 77550",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Duplex",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Water came up to the ceiling on the first floor and has not drained yet. The power is off and we cannot stay in the house so we are in a hotel for now.",
+  "estimated_loss": 96500,
+  "photo_notes_ref": "FPN-0022",
+  "field_photo_notes": "Photos show flooded first floor with waterline at ceiling height drywall saturated and electrical wiring exposed in the hallway. Unsafe to enter until power is shut off and area dried.",
+  "inspection_date": "2026-11-01",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0057"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0140"
+      ]
+    }
+  },
+  "original_values": {}
+}

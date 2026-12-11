@@ -1,0 +1,29 @@
+{
+  "claim_id": "LM-GC-0020",
+  "policy_number": "LM-POL-4820040",
+  "date_filed": "2026-11-04",
+  "property_address": "4418 Oak Ridge Dr, Orange Beach, AL 36561",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A big pine came down across the fence line in the back yard. The roof and house look fine to me, it's just the fence that needs fixing.",
+  "estimated_loss": 3900,
+  "photo_notes_ref": "FPN-0158",
+  "field_photo_notes": "Photos show fence panels down along the back line for roughly 40 ft and a leaning post. No roof damage visible, and house exterior intact.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0078",
+        "LM-GC-0101",
+        "LM-GC-0148",
+        "LM-GC-0166"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0099",
+  "policy_number": "LM-POL-4820126",
+  "date_filed": "2026-10-30",
+  "property_address": "1812 Common St, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Shingles and some decking came off the front slope in the wind, and rain got in through the roof. We are staying at a hotel for now until it's fixed.",
+  "estimated_loss": 68000,
+  "photo_notes_ref": "FPN-0073",
+  "field_photo_notes": "Photos show a blue tarp over the front slope with decking exposed in two spots. Attic and interior ceilings are dry and no water staining is visible.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Major Structural",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "detail_conflict",
+      "reason": "Form says rain got inside; photos show a dry interior with no staining."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0113"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,36 @@
+{
+  "claim_id": "LM-GC-0051",
+  "policy_number": "LM-POL-4820071",
+  "date_filed": "2026-11-09",
+  "property_address": "1442 Ryan St, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The back wall of the house is gone and we have been sleeping in the car with the kids since the storm. Please send somebody out today.",
+  "estimated_loss": 2100,
+  "photo_notes_ref": "FPN-0191",
+  "field_photo_notes": "Photos show about 20 ft of wooden privacy fence down on the south side and a gutter pulled loose from the fascia. House walls and roof intact, no interior access needed.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    },
+    "occupancy_issue": {
+      "reason": "Form status is 'Staying in home' but the description suggests: Not staying inside the home."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0003",
+        "LM-GC-0087"
+      ]
+    }
+  },
+  "original_values": {
+    "property_address": "1442 Ryan St, Lk Charles, LA 70601"
+  }
+}

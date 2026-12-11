@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0113",
+  "policy_number": "LM-POL-4820151",
+  "date_filed": "2026-10-31",
+  "property_address": "2210 Common St, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Back part of the roof is gone, we can see right into the attic and the upstairs rooms got soaked. We are staying with my sister in a hotel for now and need help getting back in.",
+  "estimated_loss": 118000,
+  "photo_notes_ref": "FPN-0073",
+  "field_photo_notes": "Photos show rear roof structure stripped to trusses over two upstairs bedrooms, ceiling and insulation gone, water damage through the full second floor. Home not habitable.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0099"
+      ]
+    }
+  },
+  "original_values": {}
+}

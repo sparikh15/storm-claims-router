@@ -1,0 +1,29 @@
+{
+  "claim_id": "LM-GC-0092",
+  "policy_number": "LM-POL-4820118",
+  "date_filed": "2026-11-06",
+  "property_address": "409 Dixie Blvd, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Several shingles torn off the back slope and there is a small leak over the kitchen sink area. Patched it with a tarp for now.",
+  "estimated_loss": 31200,
+  "photo_notes_ref": "FPN-0148",
+  "field_photo_notes": "Photos show a patched leak at the kitchen ceiling and sheathing dry on the underside of the deck. Roof repair needed but home is livable.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0043",
+        "LM-GC-0061"
+      ]
+    }
+  },
+  "original_values": {
+    "property_address": "409 Dixie Blvd, Lk Charles, LA 70601"
+  }
+}

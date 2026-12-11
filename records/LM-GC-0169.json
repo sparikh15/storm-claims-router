@@ -1,0 +1,32 @@
+{
+  "claim_id": "LM-GC-0169",
+  "policy_number": "LM-POL-4820190",
+  "date_filed": "2026-11-03",
+  "property_address": "508 Oak Harbor Rd, Bay St. Louis, MS 39520",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Duplex",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "There is a water stain on the ceiling in the upstairs hall of our duplex unit from the rain that came in. It looks like it came through the roof but only in one spot. We moved to the shelter for a few nights.",
+  "estimated_loss": 9800,
+  "photo_notes_ref": "FPN-0163",
+  "field_photo_notes": "Photos show a ceiling water stain about four feet across in one hallway, with no active dripping at inspection. Roof tarped at one corner. Home is livable and repair is limited to ceiling and paint.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0086",
+        "LM-GC-0136"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0156"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0111",
+  "policy_number": "LM-POL-4820148",
+  "date_filed": "2026-11-05",
+  "property_address": "1708 5th Ave N, Texas City, TX 77590",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Duplex",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "Wind tore off a section of soffit and debris broke one window. Rain got into the east unit through the opening.",
+  "estimated_loss": 13200,
+  "photo_notes_ref": "FPN-0101",
+  "field_photo_notes": "Photos show soffit torn away at the east corner, one window broken and water staining in the east unit ceiling. West unit unaffected.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

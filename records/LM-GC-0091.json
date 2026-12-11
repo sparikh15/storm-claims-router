@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0091",
+  "policy_number": "LM-POL-4820117",
+  "date_filed": "2026-11-05",
+  "property_address": "522 Pecan St, Port Arthur, TX 77640",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Shed roof came off in the storm and debris is across the yard. The house itself looks fine from outside and the interior seems dry.",
+  "estimated_loss": 96500,
+  "photo_notes_ref": "FPN-0130",
+  "field_photo_notes": "Photos show outbuilding roof lost and shed walls racked; main house interior dry with no water intrusion noted. Main dwelling livable.",
+  "inspection_date": "2026-11-11",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0076",
+        "LM-GC-0175"
+      ]
+    }
+  },
+  "original_values": {}
+}

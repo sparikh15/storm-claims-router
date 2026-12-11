@@ -1,0 +1,29 @@
+{
+  "claim_id": "LM-GC-0030",
+  "policy_number": "LM-POL-4820050",
+  "date_filed": "2026-11-10",
+  "property_address": "1880 Bayou Black Dr, Houma, LA 70363",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Unknown",
+  "form_damage_description": "Carport roof is torn up and one of the support poles is bent over. Not sure what else got hit back there yet so still looking at it.",
+  "estimated_loss": 33700,
+  "photo_notes_ref": "FPN-0088",
+  "field_photo_notes": "Photos show carport roof panels down on the ground with a vehicle underneath the collapsed section. Support pole bent at the base. Main house roof appears intact.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "occupancy_issue": {
+      "reason": "Occupancy is Unknown on the form."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0048"
+      ]
+    }
+  },
+  "original_values": {}
+}

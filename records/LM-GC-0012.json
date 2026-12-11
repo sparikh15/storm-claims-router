@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0012",
+  "policy_number": "LM-POL-4820032",
+  "date_filed": "2026-10-31",
+  "property_address": "2741 Pine St, Port Arthur, TX 77642",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "Roof panels blew off the mobile home and rain is coming in over the living room. We are at the shelter until someone can come out.",
+  "estimated_loss": 46800,
+  "photo_notes_ref": "FPN-0161",
+  "field_photo_notes": "Photos show no roof over the living room with panels missing and sky visible through the ceiling. Interior is soaked and the unit cannot be occupied in its current state.",
+  "inspection_date": "2026-11-08",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0034",
+        "LM-GC-0083"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0080",
+  "policy_number": "LM-POL-4820101",
+  "date_filed": "2026-10-28",
+  "property_address": "412 Pine Ave, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Some shingles came off the back of the house and there is a damp spot on the bedroom ceiling. We are still staying here for now, but it looks worse than we first thought.",
+  "estimated_loss": 52300,
+  "photo_notes_ref": "FPN-0152",
+  "field_photo_notes": "Photos show partial roof decking gone over the main bedroom, sky visible from inside, and a tarp over the remaining section. Interior wet in one room. Roof not safe to occupy.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Major Structural",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0127",
+        "LM-GC-0171"
+      ]
+    }
+  },
+  "original_values": {}
+}

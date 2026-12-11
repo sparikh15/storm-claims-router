@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0059",
+  "policy_number": "LM-POL-4820079",
+  "date_filed": "2026-10-30",
+  "property_address": "3407 Azalea Rd, Mobile, AL 36609",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Townhouse",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Ceiling leaked in one bedroom during the storm and the carpet is wet near the window. We stayed somewhere else while it dries.",
+  "estimated_loss": 9800,
+  "photo_notes_ref": "FPN-0061",
+  "field_photo_notes": "Photos show drywall stain on the bedroom ceiling and wet carpet, with water contained to one room. Roof patched, home livable after drying.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0115",
+        "LM-GC-0145"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0179",
+  "policy_number": "LM-POL-4820200",
+  "date_filed": "2026-11-10",
+  "property_address": "2287 Dauphin Island Pkwy, Mobile, AL 36605",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "The mobile home got flipped by the wind and the front end is crushed in. We were moved to the shelter the night of the storm and have not been back inside.",
+  "estimated_loss": 176500,
+  "photo_notes_ref": "FPN-0124",
+  "field_photo_notes": "Photos show the mobile home overturned onto its side with the front section crushed, no habitable roof remaining and the unit not safe to enter.",
+  "inspection_date": "2026-11-13",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0164"
+      ]
+    }
+  },
+  "original_values": {}
+}

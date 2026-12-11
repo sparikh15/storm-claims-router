@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0079",
+  "policy_number": "LM-POL-4820100",
+  "date_filed": "2026-11-15",
+  "property_address": "1933 Carrollton Ave, New Orleans, LA 70118",
+  "county": "Orleans Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A big oak came down in the wind and hit the side of the garage. I think the garage is damaged and part of the fence is gone. We are still staying here.",
+  "estimated_loss": 5200,
+  "photo_notes_ref": "FPN-0045",
+  "field_photo_notes": "Photos show oak limbs across the back yard and two fence panels down on the west side. Garage roof intact, no opening to the house. Home livable.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "detail_conflict",
+      "reason": "Form says the garage is damaged; photos show the garage roof intact."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0125"
+      ]
+    }
+  },
+  "original_values": {}
+}

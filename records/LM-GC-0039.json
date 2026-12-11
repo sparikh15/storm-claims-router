@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0039",
+  "policy_number": "LM-POL-4820059",
+  "date_filed": "2026-10-29",
+  "property_address": "305 Seawall Blvd, Galveston, TX 77550",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "Water got into the house during the storm and the place has been empty since. Not sure how bad the floors are yet.",
+  "estimated_loss": 148000,
+  "photo_notes_ref": "FPN-0195",
+  "field_photo_notes": "Photos show rotted subfloor boards in the front rooms and water staining up the lower wall studs. Floor covering is lifted and soft underfoot.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0096"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0017",
+  "policy_number": "LM-POL-4820037",
+  "date_filed": "2026-11-02",
+  "property_address": "915 Hwy 90, Bay St. Louis, MS 39520",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Part of the roof lifted up near the front of the house during the wind. You can see daylight through the attic when the wind blows hard.",
+  "estimated_loss": 88200,
+  "photo_notes_ref": "FPN-0181",
+  "field_photo_notes": "Photos show partial roof loss over the front bedrooms with decking exposed and attic open to weather. Interior ceiling collapse in one room; not safe to occupy.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0172"
+      ]
+    }
+  },
+  "original_values": {}
+}

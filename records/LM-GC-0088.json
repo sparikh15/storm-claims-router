@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0088",
+  "policy_number": "LM-POL-4820114",
+  "date_filed": "2026-11-04",
+  "property_address": "140 Coastal Hwy, Fairhope, AL 36532",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Back of the house is destroyed. Fence is gone and the siding is hanging off in places. Need someone out as soon as possible.",
+  "estimated_loss": 2950,
+  "photo_notes_ref": "FPN-0135",
+  "field_photo_notes": "Photos show only fence and siding damage on the south side with roughly 30 ft of privacy fence down and vinyl siding cracked. House intact and roof sound.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0001",
+  "policy_number": "LM-POL-4820001",
+  "date_filed": "2026-10-28",
+  "property_address": "1462 Ryan St, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Big section of the roof tore off over the back bedroom during the storm and rain got in. We are staying with my sister in Sulphur until it is covered.",
+  "estimated_loss": 58400,
+  "photo_notes_ref": "FPN-0137",
+  "field_photo_notes": "Photos show roughly a third of the roof decking missing over the rear bedroom, rafters exposed and wet insulation on the floor. Remaining rooms dry, walls standing.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0006",
+        "LM-GC-0132"
+      ]
+    }
+  },
+  "original_values": {}
+}

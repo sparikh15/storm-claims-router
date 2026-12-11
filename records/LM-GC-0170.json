@@ -1,0 +1,32 @@
+{
+  "claim_id": "LM-GC-0170",
+  "policy_number": "LM-POL-4820191",
+  "date_filed": "2026-10-30",
+  "property_address": "1140 Gulf Shore Dr, Gulf Shores, AL 36542",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Townhouse",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The storm absolutely destroyed our fence and tore off half the siding on the back of the townhouse. It is a total disaster out there and the whole back wall looks like it could come down.",
+  "estimated_loss": 2600,
+  "photo_notes_ref": "FPN-0177",
+  "field_photo_notes": "Photos show about 20 ft of privacy fence down and vinyl siding torn loose on the rear wall. Roof intact and interior dry. House is intact and safe to occupy.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0026",
+        "LM-GC-0047",
+        "LM-GC-0150"
+      ]
+    }
+  },
+  "original_values": {}
+}

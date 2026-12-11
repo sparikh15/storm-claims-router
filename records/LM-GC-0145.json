@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0145",
+  "policy_number": "LM-POL-4820177",
+  "date_filed": "2026-10-28",
+  "property_address": "1190 Ryan St, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "The trailer was picked up and pushed off its blocks by the wind and is lying on its side in the yard. We have nowhere to go and are staying at the shelter on Broad St.",
+  "estimated_loss": 213000,
+  "photo_notes_ref": "FPN-0061",
+  "field_photo_notes": "Photos show mobile home frame displaced off foundation roof panels peeled back and walls split at the seams. Structure unsafe to enter and not safe to occupy.",
+  "inspection_date": "2026-10-30",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0059",
+        "LM-GC-0115"
+      ]
+    }
+  },
+  "original_values": {}
+}

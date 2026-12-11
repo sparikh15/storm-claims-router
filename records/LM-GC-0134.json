@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0134",
+  "policy_number": "LM-POL-4820175",
+  "date_filed": "2026-11-10",
+  "property_address": "9110 Hwy 59, Foley, AL 36535",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The garage door blew inward during the storm and water got in the garage. The house itself does not seem to have any damage.",
+  "estimated_loss": 6900,
+  "photo_notes_ref": "FPN-0193",
+  "field_photo_notes": "Photos show garage door panels pushed inward with water pooled on the garage floor, no water visible inside the main dwelling. Roof and exterior walls appear undamaged.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0139"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0010",
+  "policy_number": "LM-POL-4820030",
+  "date_filed": "2026-10-30",
+  "property_address": "1906 Carter Ave, Pensacola, FL 32503",
+  "county": "Escambia County",
+  "state": "FL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A big oak limb came down onto the garage roof during the storm. Looks like there is a hole and the gutter is pulled off. We are still living at the house.",
+  "estimated_loss": 9600,
+  "photo_notes_ref": "FPN-0189",
+  "field_photo_notes": "Photos show a small hole in the garage roof where the limb struck and a crushed section of gutter along the east edge. Main house roof appears intact.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0178"
+      ]
+    }
+  },
+  "original_values": {}
+}

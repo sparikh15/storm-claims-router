@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0143",
+  "policy_number": "LM-POL-4820184",
+  "date_filed": "2026-11-06",
+  "property_address": "3302 W Scott St, Pensacola, FL 32505",
+  "county": "Escambia County",
+  "state": "FL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Rain came in through the attic vent during the storm and is dripping into the upstairs ceiling. Brown stains are spreading and the back room floor is lifting.",
+  "estimated_loss": 27500,
+  "photo_notes_ref": "FPN-0089",
+  "field_photo_notes": "Photos show water staining across the upstairs ceiling and buckled flooring in the back bedroom; attic vent flashing damaged. Power on, home occupied.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0152"
+      ]
+    }
+  },
+  "original_values": {}
+}

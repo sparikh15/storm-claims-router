@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0064",
+  "policy_number": "LM-POL-4820084",
+  "date_filed": "2026-11-02",
+  "property_address": "3106 Market St, Pascagoula, MS 39567",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Back wall siding is damaged from the storm and I can see boards hanging loose along the bottom edge of the rear of the house. Nothing inside looks wet.",
+  "estimated_loss": 2600,
+  "photo_notes_ref": "FPN-0093",
+  "field_photo_notes": "Photos show siding panels loose on the back wall and the gutter pulled free from the eave on the same side. Interior ceiling and walls are dry and the house is intact.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

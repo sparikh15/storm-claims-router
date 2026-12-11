@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0130",
+  "policy_number": "LM-POL-4820170",
+  "date_filed": "2026-11-10",
+  "property_address": "3219 Market St, Pascagoula, MS 39567",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "The back wall of the house pulled away from the foundation and part of the roof blew off. We moved into a hotel and the adjuster said it is braced now.",
+  "estimated_loss": 149000,
+  "photo_notes_ref": "FPN-0068",
+  "field_photo_notes": "Photos show rear wall separated at the sill plate, roof partly open over two back bedrooms, temporary bracing on the rear wall. Not safe to re-enter without shoring.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0038"
+      ]
+    }
+  },
+  "original_values": {}
+}

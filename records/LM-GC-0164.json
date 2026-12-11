@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0164",
+  "policy_number": "LM-POL-4820200",
+  "date_filed": "2026-11-15",
+  "property_address": "771 Sunrise Blvd, Lake Charles, LA 70607",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Duplex",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "Flood water came up to the ceiling in both floors and has not drained. We got out with only what we could carry and are in a shelter now.",
+  "estimated_loss": 112000,
+  "photo_notes_ref": "FPN-0004",
+  "field_photo_notes": "Photos show a six-foot mud line on the walls of both units and interior drywall gone. No power to the building and the structure is not safe to enter.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0179"
+      ]
+    }
+  },
+  "original_values": {}
+}

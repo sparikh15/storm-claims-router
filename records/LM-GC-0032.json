@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0032",
+  "policy_number": "LM-POL-4820052",
+  "date_filed": "2026-10-29",
+  "property_address": "605 Bayou Rd, Houma, LA 70360",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Just a little water under the back door and some wet carpet. We're still sleeping at the house, nothing serious I think.",
+  "estimated_loss": 61500,
+  "photo_notes_ref": "FPN-0187",
+  "field_photo_notes": "Photos show mobile home flooded to about 30 inches on interior walls, subfloor soft and sagging, electrical panel submerged. Structure not safe to enter or occupy.",
+  "inspection_date": "2026-11-02",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0058",
+        "LM-GC-0146"
+      ]
+    }
+  },
+  "original_values": {}
+}

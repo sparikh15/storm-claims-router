@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0006",
+  "policy_number": "LM-POL-4820026",
+  "date_filed": "2026-10-28",
+  "property_address": "2215 Ryder St, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Shingles came off the back slope during the storm and I can see daylight in the upstairs bedroom ceiling. We are still sleeping in the house but it is leaking.",
+  "estimated_loss": 58400,
+  "photo_notes_ref": "FPN-0137",
+  "field_photo_notes": "Photos show roof decking exposed over two bedrooms at the rear of the house with shingles stripped from the back slope. Tarp in place and interior staining visible.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0001",
+        "LM-GC-0132"
+      ]
+    }
+  },
+  "original_values": {}
+}

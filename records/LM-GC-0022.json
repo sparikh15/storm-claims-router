@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0022",
+  "policy_number": "LM-POL-4820042",
+  "date_filed": "2026-11-05",
+  "property_address": "1622 Mill St, Waveland, MS 39576",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Duplex",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Unknown",
+  "form_damage_description": "A few ridge shingles blew off in the storm and I can see daylight through one spot in the attic. Inside looks dry so far and it is probably nothing major.",
+  "estimated_loss": 9800,
+  "photo_notes_ref": "FPN-0029",
+  "field_photo_notes": "Photos show a small patch of ridge shingles missing over the north slope with a tarp already in place. Interior ceilings are dry with no staining in the upstairs rooms.",
+  "inspection_date": "2026-11-08",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "occupancy_issue": {
+      "reason": "Occupancy is Unknown on the form."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0071",
+        "LM-GC-0128"
+      ]
+    }
+  },
+  "original_values": {}
+}

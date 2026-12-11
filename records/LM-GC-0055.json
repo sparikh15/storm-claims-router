@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0055",
+  "policy_number": "LM-POL-4820075",
+  "date_filed": "2026-11-06",
+  "property_address": "4418 Hwy 73, Nederland, TX 77627",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Wind lifted several roof panels on the mobile home and rain has come in through the ceiling. Wet carpet in the back bedroom. We are staying with my sister for now.",
+  "estimated_loss": 12400,
+  "photo_notes_ref": "FPN-0083",
+  "field_photo_notes": "Photos show torn skirting along the north and east sides and wet carpet in the rear bedroom. Roof panels loose at the ridge, no open decking seen. Power on.",
+  "inspection_date": "2026-11-12",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

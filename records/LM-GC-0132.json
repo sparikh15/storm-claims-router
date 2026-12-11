@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0132",
+  "policy_number": "LM-POL-4820173",
+  "date_filed": "2026-11-03",
+  "property_address": "6210 Hwy 56, Chauvin, LA 70344",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Part of the roof on the trailer peeled off and rain got in. It is a little wet, nothing major. We are still staying in it.",
+  "estimated_loss": 78000,
+  "photo_notes_ref": "FPN-0137",
+  "field_photo_notes": "Photos show roof skin peeled back along the full length of the trailer, open to rain in the living room and bedroom, with the interior ceiling collapsed in one section. Not habitable.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0001",
+        "LM-GC-0006"
+      ]
+    }
+  },
+  "original_values": {}
+}

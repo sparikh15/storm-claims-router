@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0077",
+  "policy_number": "LM-POL-4820098",
+  "date_filed": "2026-11-13",
+  "property_address": "1204 Section Rd, Fairhope, AL 36532",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Roof was damaged on the north side of the house in the storm and I can see daylight in one spot. Not sure how bad the rest is.",
+  "estimated_loss": 9200,
+  "photo_notes_ref": "FPN-0001",
+  "field_photo_notes": "Photos show ridge cap lifted on the north slope and a few shingles missing near the peak. Decking not exposed and interior dry.",
+  "inspection_date": "2026-11-15",
+  "handler_queue": "Routine Repair",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "detail_conflict",
+      "reason": "Form says daylight shows through the roof; photos show no exposed decking."
+    }
+  },
+  "original_values": {}
+}

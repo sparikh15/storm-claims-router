@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0083",
+  "policy_number": "LM-POL-4820104",
+  "date_filed": "2026-10-29",
+  "property_address": "2231 Dauphin Island Pkwy, Mobile, AL 36605",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Townhouse",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Wind tore off some vinyl siding on the back side and broke one window upstairs. Rain got in around the frame so there is some staining on the wall.",
+  "estimated_loss": 9800,
+  "photo_notes_ref": "FPN-0161",
+  "field_photo_notes": "Photos show vinyl siding missing on the rear elevation and one upstairs window broken. Interior water staining on the wall beneath it is contained to that room. Roof intact.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0012",
+        "LM-GC-0034"
+      ]
+    }
+  },
+  "original_values": {}
+}

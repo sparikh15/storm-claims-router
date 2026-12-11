@@ -1,0 +1,32 @@
+{
+  "claim_id": "LM-GC-0138",
+  "policy_number": "LM-POL-4820171",
+  "date_filed": "2026-10-31",
+  "property_address": "1402 20th St, Gulfport, MS 39501",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Shingles came off the back slope of the roof in the storm. We got a tarp on it the next day and we are still sleeping in the house.",
+  "estimated_loss": 44000,
+  "photo_notes_ref": "FPN-0198",
+  "field_photo_notes": "Photos show shingles stripped from the rear slope, roof decking intact underneath and the tarp holding. Interior dry in the photographed rooms.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0073",
+        "LM-GC-0159"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0131"
+      ]
+    }
+  },
+  "original_values": {}
+}

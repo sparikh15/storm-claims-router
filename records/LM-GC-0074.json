@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0074",
+  "policy_number": "LM-POL-4820095",
+  "date_filed": "2026-11-10",
+  "property_address": "1607 Marina Dr, League City, TX 77573",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "Flood water reached the first floor of the house during the surge and it has not drained. Nobody is living there right now.",
+  "estimated_loss": 136000,
+  "photo_notes_ref": "FPN-0014",
+  "field_photo_notes": "Photos show standing water across the first floor and open wall cavities where drywall was pulled down. Not safe to enter without shoring.",
+  "inspection_date": "2026-11-12",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

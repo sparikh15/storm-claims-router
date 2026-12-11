@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0093",
+  "policy_number": "LM-POL-4820120",
+  "date_filed": "2026-11-07",
+  "property_address": "66 Live Oak Rd, Panama City, FL 32401",
+  "county": "Bay County",
+  "state": "FL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Tree branch came down onto the screen porch and damaged the screens and railing. Porch is unusable until fixed.",
+  "estimated_loss": 5600,
+  "photo_notes_ref": "FPN-0157",
+  "field_photo_notes": "Photos show screen panels torn out on two sides and porch rail bent where the limb struck. Roof and main house unaffected.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

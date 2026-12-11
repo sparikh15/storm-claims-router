@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0109",
+  "policy_number": "LM-POL-4820143",
+  "date_filed": "2026-11-04",
+  "property_address": "3217 Hessmer Ave, Metairie, LA 70002",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Shingles came off one slope of the roof and there is a damp patch in the hallway ceiling. Nothing major.",
+  "estimated_loss": 29500,
+  "photo_notes_ref": "FPN-0176",
+  "field_photo_notes": "Photos show missing shingles on the east slope and water staining on the hall ceiling. Decking intact, no structural loss noted, home livable.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0129"
+      ]
+    }
+  },
+  "original_values": {}
+}

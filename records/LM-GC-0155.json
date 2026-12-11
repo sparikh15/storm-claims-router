@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0155",
+  "policy_number": "LM-POL-4820189",
+  "date_filed": "2026-10-28",
+  "property_address": "640 Cypress Ave, Thibodaux, LA 70301",
+  "county": "Lafourche Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A large limb came down and hit the side of the house during the storm. The gutter is bent and there is some damage to the siding, but we are staying put.",
+  "estimated_loss": 9300,
+  "photo_notes_ref": "FPN-0070",
+  "field_photo_notes": "Photos show dented gutter on the east side and a small siding crack below the eave. Limb has been removed from the yard, and roof and windows are intact.",
+  "inspection_date": "2026-10-30",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0168"
+      ]
+    }
+  },
+  "original_values": {}
+}

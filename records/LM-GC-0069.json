@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0069",
+  "policy_number": "LM-POL-4820089",
+  "date_filed": "2026-11-05",
+  "property_address": "2814 Thomas Dr, Panama City Beach, FL 32408",
+  "county": "Bay County",
+  "state": "FL",
+  "property_type": "Duplex",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Water came up into the lower floor of the duplex and everything on the ground level is soaked. The upstairs side looks dry but the walls downstairs are bad.",
+  "estimated_loss": 44200,
+  "photo_notes_ref": "FPN-0084",
+  "field_photo_notes": "Photos show wet drywall and baseboards on the lower level of the duplex with water lines above the floor. Roof is intact and the upper unit shows no water damage.",
+  "inspection_date": "2026-11-08",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0158"
+      ]
+    }
+  },
+  "original_values": {}
+}

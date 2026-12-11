@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0118",
+  "policy_number": "LM-POL-4820157",
+  "date_filed": "2026-11-02",
+  "property_address": "227 E Beach Dr, Panama City, FL 32401",
+  "county": "Bay County",
+  "state": "FL",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "Wind blew both sliding glass doors in on the unit facing the water and there is standing water across the floor. The rest of the building looks solid to me.",
+  "estimated_loss": 11500,
+  "photo_notes_ref": "FPN-0035",
+  "field_photo_notes": "Photos show sliding door frames breached on the seaward unit, water across the floor of one unit to about the baseboards. Building structure appears sound, unit unoccupied.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

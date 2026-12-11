@@ -1,0 +1,28 @@
+{
+  "claim_id": "LM-GC-0008",
+  "policy_number": "LM-POL-4820028",
+  "date_filed": "2026-10-29",
+  "property_address": "3117 Ocean Blvd, Gulf Shores, AL 36542",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Small brown stain on the hallway ceiling of the condo from the rain last week. Otherwise it looks fine and we are staying put.",
+  "estimated_loss": 7300,
+  "photo_notes_ref": "FPN-0112",
+  "field_photo_notes": "Photos show one damp patch on the hallway ceiling about the size of a dinner plate. No structural damage seen and the roof membrane appears intact.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0031",
+        "LM-GC-0119",
+        "LM-GC-0157"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0180",
+  "policy_number": "LM-POL-4820201",
+  "date_filed": "2026-11-15",
+  "property_address": "540 Live Oak Rd, League City, TX 77573",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A big limb came off the oak and knocked down several panels of the back fence. The house looks fine from what I can see, just need the fence fixed.",
+  "estimated_loss": 3200,
+  "photo_notes_ref": "FPN-0111",
+  "field_photo_notes": "Photos show several back fence panels down and leaning, with the house itself undamaged and no roof or wall damage visible from the yard.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0072"
+      ]
+    }
+  },
+  "original_values": {}
+}

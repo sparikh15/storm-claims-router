@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0067",
+  "policy_number": "LM-POL-4820087",
+  "date_filed": "2026-11-03",
+  "property_address": "905 Canal St, Thibodaux, LA 70301",
+  "county": "Lafourche Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "The outside wall on the side of the house is cracked all the way up and the whole house feels like it has moved off the foundation. The front porch has pulled away.",
+  "estimated_loss": 118000,
+  "photo_notes_ref": "FPN-0052",
+  "field_photo_notes": "Photos show exterior wall racking out of plumb and a cracked foundation line on the north side. Front porch has collapsed away from the house and the structure is shifted.",
+  "inspection_date": "2026-11-11",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

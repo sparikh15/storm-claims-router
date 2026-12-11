@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0084",
+  "policy_number": "LM-POL-4820105",
+  "date_filed": "2026-10-30",
+  "property_address": "58 Hwy 90, Waveland, MS 39576",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "An oak limb came down onto the roof of the trailer during the storm. There is a hole where it hit and water has been coming through into the front bedroom.",
+  "estimated_loss": 27400,
+  "photo_notes_ref": "FPN-0133",
+  "field_photo_notes": "Photos show a tarped hole in the mobile home roof where the limb struck and a wet, discolored ceiling in one bedroom. Limb removed from the roof. Contents not yet assessed.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

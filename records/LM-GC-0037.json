@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0037",
+  "policy_number": "LM-POL-4820057",
+  "date_filed": "2026-11-02",
+  "property_address": "4410 Cypress Ln, Gulfport, MS 39501",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Minor Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Some shingles were lost and there's a small drip in one bedroom. Thought it was minor so we are still living here.",
+  "estimated_loss": 96000,
+  "photo_notes_ref": "FPN-0129",
+  "field_photo_notes": "Photos show roof decking gone over bedroom, ceiling down in the same room, open sky visible through the attic. Structure unsafe to occupy until tarped.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    }
+  },
+  "original_values": {}
+}

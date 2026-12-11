@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0034",
+  "policy_number": "LM-POL-4820054",
+  "date_filed": "2026-10-30",
+  "property_address": "77 Gulf Shore Dr, Biloxi, MS 39530",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Townhouse",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "Water came in through the ground floor and the roof has a hole over the back section. We are at the shelter with the kids.",
+  "estimated_loss": 52000,
+  "photo_notes_ref": "FPN-0161",
+  "field_photo_notes": "Photos show partial roof loss over rear unit, exposed wall framing on two ground-floor walls, and water staining to the second floor. Unit not yet safe for full occupancy.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0012",
+        "LM-GC-0083"
+      ]
+    }
+  },
+  "original_values": {}
+}

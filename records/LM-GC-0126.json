@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0126",
+  "policy_number": "LM-POL-4820166",
+  "date_filed": "2026-10-28",
+  "property_address": "1402 Dauphin St, Mobile, AL 36604",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A big pine came down across the back of the house and crushed the workshop and one corner of the roof. The shed is gone too.",
+  "estimated_loss": 91000,
+  "photo_notes_ref": "FPN-0015",
+  "field_photo_notes": "Photos show pine trunk across detached workshop, workshop collapsed, roof corner over main house punctured by limbs. Main dwelling standing; tarp needed on roof.",
+  "inspection_date": "2026-10-30",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0136"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0018",
+  "policy_number": "LM-POL-4820038",
+  "date_filed": "2026-11-03",
+  "property_address": "2280 Kirkland Ave, Kenner, LA 70062",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Townhouse",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The downstairs flooded during the storm and the water stood for a couple of days. Walls are dry now but the floor feels soft in places.",
+  "estimated_loss": 11600,
+  "photo_notes_ref": "FPN-0031",
+  "field_photo_notes": "Photos show ceiling staining in the downstairs hallway and warped flooring in one room. Walls dry to touch; power on and house livable with repairs.",
+  "inspection_date": "2026-11-11",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0045"
+      ]
+    }
+  },
+  "original_values": {}
+}

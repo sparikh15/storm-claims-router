@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0085",
+  "policy_number": "LM-POL-4820108",
+  "date_filed": "2026-11-01",
+  "property_address": "621 Magnolia Dr, Pascagoula, MS 39567",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Wind took the gutter off the house and blew the back fence over. Nothing inside looks wet, so we are still staying in the house.",
+  "estimated_loss": 4800,
+  "photo_notes_ref": "FPN-0144",
+  "field_photo_notes": "Photos show gutter detached and hanging on the south side and about 20 ft of privacy fence leaning. House intact, no interior damage visible.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0013",
+        "LM-GC-0054",
+        "LM-GC-0110",
+        "LM-GC-0114",
+        "LM-GC-0173"
+      ]
+    }
+  },
+  "original_values": {}
+}

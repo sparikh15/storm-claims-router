@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0062",
+  "policy_number": "LM-POL-4820082",
+  "date_filed": "2026-11-01",
+  "property_address": "1811 Veterans Memorial Blvd, Metairie, LA 70001",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Townhouse",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "Water came in from the street side of the lower unit during the surge and has not fully drained. We have moved out until it is dried out.",
+  "estimated_loss": 36400,
+  "photo_notes_ref": "FPN-0006",
+  "field_photo_notes": "Photos show drywall cut out to about four feet along the lower walls and subfloor soft and wet in both bedrooms. Mold smell noted, unit unoccupied.",
+  "inspection_date": "2026-11-07",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

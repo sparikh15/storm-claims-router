@@ -1,0 +1,32 @@
+{
+  "claim_id": "LM-GC-0154",
+  "policy_number": "LM-POL-4820187",
+  "date_filed": "2026-10-31",
+  "property_address": "98 Sunset Dr, Foley, AL 36535",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "Storm surge pushed water into the house and it reached the electrical outlets along the first floor. Nobody has been living there since the flood.",
+  "estimated_loss": 12400,
+  "photo_notes_ref": "FPN-0120",
+  "field_photo_notes": "Photos show drywall wicking up about two feet on the ground floor walls and baseboards pulled away. Framing is sound and the structure is livable once dried out.",
+  "inspection_date": "2026-11-04",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0019",
+        "LM-GC-0049"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0166"
+      ]
+    }
+  },
+  "original_values": {}
+}

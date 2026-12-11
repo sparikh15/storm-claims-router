@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0098",
+  "policy_number": "LM-POL-4820125",
+  "date_filed": "2026-11-12",
+  "property_address": "45 Shell Rd, Waveland, MS 39576",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Flood water came up over the living room floor, and the floorboards have lifted. We are staying with family for now. Please send someone out as soon as possible.",
+  "estimated_loss": 112400,
+  "photo_notes_ref": "FPN-0141",
+  "field_photo_notes": "Photos show a flood line on the walls, floors lifted in the living room, no power at the meter, and house unsafe to enter. Roof appears intact, but structure needs assessment.",
+  "inspection_date": "2026-11-15",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0165"
+      ]
+    }
+  },
+  "original_values": {}
+}

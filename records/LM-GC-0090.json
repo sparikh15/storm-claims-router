@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0090",
+  "policy_number": "LM-POL-4820116",
+  "date_filed": "2026-11-05",
+  "property_address": "1015 Government St, Mobile, AL 36604",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Bathroom ceiling is dripping after the storm and water is coming through the light fixture. We are still staying in the house for now.",
+  "estimated_loss": 11500,
+  "photo_notes_ref": "FPN-0197",
+  "field_photo_notes": "Photos show water stain and one soft spot on the bathroom ceiling, with a damp patch spreading along the wall. Contained leak, home livable.",
+  "inspection_date": "2026-11-13",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

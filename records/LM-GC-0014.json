@@ -1,0 +1,28 @@
+{
+  "claim_id": "LM-GC-0014",
+  "policy_number": "LM-POL-4820034",
+  "date_filed": "2026-11-01",
+  "property_address": "7720 Shell Beach Dr, Lake Charles, LA 70605",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Townhouse",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Water came in through a bedroom window during the storm and soaked the carpet. Carpet is still wet and smells musty, but the roof looks fine from the ground.",
+  "estimated_loss": 8900,
+  "photo_notes_ref": "FPN-0009",
+  "field_photo_notes": "Photos show wet carpet across one bedroom floor with water staining on the window sill. Roof intact with no visible openings; power on and house livable.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0149"
+      ]
+    }
+  },
+  "original_values": {
+    "property_address": "7720 Shell Beach Dr, Lk Charles, LA 70605"
+  }
+}

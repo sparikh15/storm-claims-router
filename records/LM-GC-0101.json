@@ -1,0 +1,29 @@
+{
+  "claim_id": "LM-GC-0101",
+  "policy_number": "LM-POL-4820128",
+  "date_filed": "2026-10-29",
+  "property_address": "3620 Gulfway Dr, Port Arthur, TX 77642",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "The roof skin peeled back off the trailer in the wind and water got into the living room. We moved in with my sister in Beaumont after the storm.",
+  "estimated_loss": 97000,
+  "photo_notes_ref": "FPN-0158",
+  "field_photo_notes": "Photos show the mobile home shifted off its piers, skirting torn away and roof panels missing over the living area. Not safe to occupy.",
+  "inspection_date": "2026-11-02",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0020",
+        "LM-GC-0078",
+        "LM-GC-0148",
+        "LM-GC-0166"
+      ]
+    }
+  },
+  "original_values": {}
+}

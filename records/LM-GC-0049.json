@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0049",
+  "policy_number": "LM-POL-4820069",
+  "date_filed": "2026-10-29",
+  "property_address": "501 Sunset Dr, Foley, AL 36535",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Shingles came off the roof over the kitchen and water is coming through the ceiling when it rains. We have a bucket under it for now and are still living here.",
+  "estimated_loss": 19800,
+  "photo_notes_ref": "FPN-0120",
+  "field_photo_notes": "Photos show a blue tarp over the kitchen section of roof and a ceiling stain that is dry at time of inspection. Shingles missing across the rear slope, no decking exposed.",
+  "inspection_date": "2026-11-02",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0019",
+        "LM-GC-0154"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,33 @@
+{
+  "claim_id": "LM-GC-0151",
+  "policy_number": "LM-POL-4820183",
+  "date_filed": "2026-10-28",
+  "property_address": "1670 Bayou Blvd, Lake Charles, LA 70615",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Shingles came off and the attic is damp. We think there is a leak where the vent pipe is. We are still living in the house and it is manageable for now.",
+  "estimated_loss": 41200,
+  "photo_notes_ref": "FPN-0034",
+  "field_photo_notes": "Photos show a small patch of roof shingles missing near the vent stack with tarp applied. Attic sheathing damp but interior ceilings dry and home livable.",
+  "inspection_date": "2026-10-31",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0033"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0142"
+      ]
+    }
+  },
+  "original_values": {
+    "property_address": "1670 Bayou Blvd, Lk Charles, LA 70615"
+  }
+}

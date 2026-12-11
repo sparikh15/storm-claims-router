@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0025",
+  "policy_number": "LM-POL-4820045",
+  "date_filed": "2026-11-06",
+  "property_address": "788 Cedar Ln, Ocean Springs, MS 39564",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The siding came ripped off the whole side of the house and I can see the sheathing underneath. It looks really bad from the yard. We are still living here.",
+  "estimated_loss": 2950,
+  "photo_notes_ref": "FPN-0064",
+  "field_photo_notes": "Photos show loose vinyl siding on one wall only with a single section hanging at the corner. Rest of the exterior is intact and the house is secure.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0002"
+      ]
+    }
+  },
+  "original_values": {}
+}

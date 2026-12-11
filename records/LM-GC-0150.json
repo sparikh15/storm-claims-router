@@ -1,0 +1,37 @@
+{
+  "claim_id": "LM-GC-0150",
+  "policy_number": "LM-POL-4820182",
+  "date_filed": "2026-11-06",
+  "property_address": "508 Beach Dr, Bay St. Louis, MS 39520",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The house is destroyed and nothing is left standing on the east side. The whole place needs to be torn down and we do not know what to do next.",
+  "estimated_loss": 3100,
+  "photo_notes_ref": "FPN-0177",
+  "field_photo_notes": "Photos show roughly 20 ft of privacy fence down on the east side and gutter detached along the south eave. House intact with no roof or wall damage visible.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0026",
+        "LM-GC-0047",
+        "LM-GC-0170"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0141"
+      ]
+    }
+  },
+  "original_values": {}
+}

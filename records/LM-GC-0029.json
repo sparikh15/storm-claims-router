@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0029",
+  "policy_number": "LM-POL-4820049",
+  "date_filed": "2026-11-09",
+  "property_address": "3305 Halls Mill Rd, Mobile, AL 36606",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Townhouse",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A tree came down on the back deck and crushed the railing. Only small damage to the roof and we are still staying at the house.",
+  "estimated_loss": 7700,
+  "photo_notes_ref": "FPN-0171",
+  "field_photo_notes": "Photos show railing sections crushed flat and a deck board split under the fallen limb. Small dent at the roof edge and the rest of the roof is intact.",
+  "inspection_date": "2026-11-15",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0063",
+  "policy_number": "LM-POL-4820083",
+  "date_filed": "2026-11-01",
+  "property_address": "203 Main St, Cameron, LA 70631",
+  "county": "Cameron Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Roof came off the north side of the trailer in the wind and we have a blue tarp on it for now. We are staying with my sister in Lake Charles.",
+  "estimated_loss": 52000,
+  "photo_notes_ref": "FPN-0175",
+  "field_photo_notes": "Photos show mobile home roof panels peeled back on the north half, interior walls exposed to the weather and insulation soaked. Unit not habitable.",
+  "inspection_date": "2026-11-08",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

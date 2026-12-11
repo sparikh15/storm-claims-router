@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0068",
+  "policy_number": "LM-POL-4820088",
+  "date_filed": "2026-11-04",
+  "property_address": "1450 Pass Rd, Biloxi, MS 39530",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "The wind tore off part of the siding and I think the roof lost a big section over the front half. It is a mobile home so I am worried about it moving.",
+  "estimated_loss": 128000,
+  "photo_notes_ref": "FPN-0121",
+  "field_photo_notes": "Photos show a large open section of roof over the front half with sky visible through the rafters. Siding stripped on two walls and the unit is not safe to occupy.",
+  "inspection_date": "2026-11-12",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0104"
+      ]
+    }
+  },
+  "original_values": {}
+}

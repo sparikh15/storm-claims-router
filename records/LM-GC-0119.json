@@ -1,0 +1,28 @@
+{
+  "claim_id": "LM-GC-0119",
+  "policy_number": "LM-POL-4820158",
+  "date_filed": "2026-10-30",
+  "property_address": "1543 Barrow St, Houma, LA 70360",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "A big oak came down right through the roof over two bedrooms and the rafters are broken. The rest of the house is still livable, we just need the roof and bedrooms fixed.",
+  "estimated_loss": 72000,
+  "photo_notes_ref": "FPN-0112",
+  "field_photo_notes": "Photos show oak limb penetrating roof decking over two bedrooms, rafters broken and ceiling collapsed in those rooms. Remainder of house intact and habitable, tarp applied.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0008",
+        "LM-GC-0031",
+        "LM-GC-0157"
+      ]
+    }
+  },
+  "original_values": {}
+}

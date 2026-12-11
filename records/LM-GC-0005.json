@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0005",
+  "policy_number": "LM-POL-4820005",
+  "date_filed": "2026-10-29",
+  "property_address": "1902 Old Shell Rd, Mobile, AL 36604",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A few shingles blew off near the chimney and we have a small leak stain in the living room ceiling. Put a tarp up ourselves and we are still at home.",
+  "estimated_loss": 14700,
+  "photo_notes_ref": "FPN-0046",
+  "field_photo_notes": "Photos show tarp secured over a small area of missing shingles by the chimney and a dry water stain on the living room ceiling. Interior otherwise dry, power on.",
+  "inspection_date": "2026-11-01",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

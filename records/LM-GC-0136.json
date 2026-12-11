@@ -1,0 +1,32 @@
+{
+  "claim_id": "LM-GC-0136",
+  "policy_number": "LM-POL-4820166",
+  "date_filed": "2026-11-01",
+  "property_address": "812 Marion Ct, Gretna, LA 70053",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Duplex",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Wind took out the gable end on the left unit and the wall is open to the weather. The tenant family is staying with relatives until repairs start.",
+  "estimated_loss": 57000,
+  "photo_notes_ref": "FPN-0163",
+  "field_photo_notes": "Photos show gable end blown out on one unit, open wall exposed to rain and sheathing torn away. Temporary bracing needed before anyone returns.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0086",
+        "LM-GC-0169"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0126"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0135",
+  "policy_number": "LM-POL-4820161",
+  "date_filed": "2026-11-05",
+  "property_address": "3410 Mossy Oak Dr, Houma, LA 70360",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Half the roof is gone over the back bedrooms. Water is coming through into the house, so we have had to leave for the hotel until it is fixed.",
+  "estimated_loss": 142000,
+  "photo_notes_ref": "FPN-0128",
+  "field_photo_notes": "Photos show roof decking gone over the back half of the house, exposed rafters and the bedroom ceiling collapsed in two places. Not safe to occupy.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

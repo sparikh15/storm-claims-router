@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0066",
+  "policy_number": "LM-POL-4820086",
+  "date_filed": "2026-11-03",
+  "property_address": "24 Beach Blvd, Gulf Shores, AL 36542",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Water is coming through the hallway ceiling after the rain and there is a brown stain that keeps growing. We think it is coming from the roof somewhere above.",
+  "estimated_loss": 12600,
+  "photo_notes_ref": "FPN-0168",
+  "field_photo_notes": "Photos show a contained water stain on the hallway ceiling with no sagging or buckling. Roof has been tarped and the unit is livable.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

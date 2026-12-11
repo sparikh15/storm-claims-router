@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0042",
+  "policy_number": "LM-POL-4820062",
+  "date_filed": "2026-11-05",
+  "property_address": "640 Beach Blvd, Biloxi, MS 39530",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Unit has structural damage after the storm and the building manager says the upper section is not secure. We have moved in with my sister for now.",
+  "estimated_loss": 112000,
+  "photo_notes_ref": "FPN-0159",
+  "field_photo_notes": "Photos show a cracked load-bearing wall in the living area and partial roof loss over the top floor. Ceiling sagging in two places with daylight visible through the roof.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0176"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,33 @@
+{
+  "claim_id": "LM-GC-0129",
+  "policy_number": "LM-POL-4820169",
+  "date_filed": "2026-11-05",
+  "property_address": "1908 Ryan St, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Duplex",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Siding panels came off the north wall of the duplex and the carport frame is bent. Inside looks fine, so it is mostly cosmetic.",
+  "estimated_loss": 4400,
+  "photo_notes_ref": "FPN-0176",
+  "field_photo_notes": "Photos show north wall siding panels stripped away and carport frame bent. Interior walls and ceilings intact, house occupied with no water intrusion.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0109"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0137"
+      ]
+    }
+  },
+  "original_values": {
+    "property_address": "1908 Ryan St, Lk Charles, LA 70601"
+  }
+}

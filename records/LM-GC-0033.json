@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0033",
+  "policy_number": "LM-POL-4820053",
+  "date_filed": "2026-10-29",
+  "property_address": "418 Hickory Ave, Metairie, LA 70001",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Wind tore off some siding on the east side and rain got in. We have moved in with my sister until it's dry.",
+  "estimated_loss": 7200,
+  "photo_notes_ref": "FPN-0034",
+  "field_photo_notes": "Photos show siding panels loose on east wall and a brown ceiling stain with small active leak in hall bath. Home livable, power on.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0151"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0128",
+  "policy_number": "LM-POL-4820168",
+  "date_filed": "2026-11-02",
+  "property_address": "2711 25th Ave, Gulfport, MS 39501",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Water came up through the whole first floor and has not gone down. We are still in the house but the power was cut off by the utility.",
+  "estimated_loss": 87000,
+  "photo_notes_ref": "FPN-0029",
+  "field_photo_notes": "Photos show standing water across all rooms of the ground floor, a water line on the drywall near knee height, and the electrical panel shut off. Not safe to occupy.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0022",
+        "LM-GC-0071"
+      ]
+    }
+  },
+  "original_values": {}
+}

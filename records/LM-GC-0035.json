@@ -1,0 +1,34 @@
+{
+  "claim_id": "LM-GC-0035",
+  "policy_number": "LM-POL-4820055",
+  "date_filed": "2026-10-28",
+  "property_address": "2310 Dauphin Island Pkwy, Mobile, AL 36605",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A big oak came down in the yard and the back of the house looks open to me. Everything is a mess and I'm scared to go in.",
+  "estimated_loss": 3800,
+  "photo_notes_ref": "FPN-0023",
+  "field_photo_notes": "Photos show about 20 ft of privacy fence down under the oak and gutter detached on the south side. House intact, roof and walls undamaged.",
+  "inspection_date": "2026-10-30",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    },
+    "occupancy_issue": {
+      "reason": "Form status is 'Staying in home' but the description suggests: Not staying inside the home."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0009",
+        "LM-GC-0133"
+      ]
+    }
+  },
+  "original_values": {}
+}

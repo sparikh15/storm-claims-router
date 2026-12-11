@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0015",
+  "policy_number": "LM-POL-4820035",
+  "date_filed": "2026-11-01",
+  "property_address": "602 Beach Blvd, Biloxi, MS 39531",
+  "county": "Harrison County",
+  "state": "MS",
+  "property_type": "Townhouse",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "House is destroyed and cannot be lived in. Fence came down on the side and gutter is hanging, so please send someone quickly.",
+  "estimated_loss": 3800,
+  "photo_notes_ref": "FPN-0166",
+  "field_photo_notes": "Photos show privacy fence down along the south side for about 20 ft and gutter hanging loose on the back eave. House structure intact, no roof or wall loss.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0089",
+        "LM-GC-0153"
+      ]
+    }
+  },
+  "original_values": {}
+}

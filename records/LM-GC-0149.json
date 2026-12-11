@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0149",
+  "policy_number": "LM-POL-4820181",
+  "date_filed": "2026-10-30",
+  "property_address": "1103 Scenic Hwy, Pensacola, FL 32503",
+  "county": "Escambia County",
+  "state": "FL",
+  "property_type": "Townhouse",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "An oak came down across the back porch during the storm and crushed part of the porch roof. We are staying with my sister across town until the repairs are done.",
+  "estimated_loss": 22700,
+  "photo_notes_ref": "FPN-0009",
+  "field_photo_notes": "Photos show crushed back porch roof with fallen limb across railing and debris on patio. Main roof and interior of townhouse intact. Home livable.",
+  "inspection_date": "2026-11-02",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0014"
+      ]
+    }
+  },
+  "original_values": {}
+}

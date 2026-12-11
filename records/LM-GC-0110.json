@@ -1,0 +1,30 @@
+{
+  "claim_id": "LM-GC-0110",
+  "policy_number": "LM-POL-4820147",
+  "date_filed": "2026-11-10",
+  "property_address": "226 Pinewood Ct, Daphne, AL 36526",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Townhouse",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Privacy fence section is lying flat in the backyard and one shutter is gone off the front window. Not urgent.",
+  "estimated_loss": 2650,
+  "photo_notes_ref": "FPN-0144",
+  "field_photo_notes": "Photos confirm about 12 ft of privacy fence down on the north side and one front shutter detached. Siding intact, house secure and occupied.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0013",
+        "LM-GC-0054",
+        "LM-GC-0085",
+        "LM-GC-0114",
+        "LM-GC-0173"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0023",
+  "policy_number": "LM-POL-4820043",
+  "date_filed": "2026-11-05",
+  "property_address": "9205 Westway Dr, League City, TX 77573",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A crack runs up the back wall from the window and the house feels a little off level when I walk across the floor. Still staying here for now since the rest seems fine.",
+  "estimated_loss": 81500,
+  "photo_notes_ref": "FPN-0105",
+  "field_photo_notes": "Photos show diagonal cracking along the rear exterior wall at the window head and the floor sloping toward the hall. Possible foundation movement; flagged for structural review.",
+  "inspection_date": "2026-11-13",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0131"
+      ]
+    }
+  },
+  "original_values": {}
+}

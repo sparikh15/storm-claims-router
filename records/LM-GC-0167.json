@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0167",
+  "policy_number": "LM-POL-4820188",
+  "date_filed": "2026-10-29",
+  "property_address": "77 Front St, Galveston, TX 77550",
+  "county": "Galveston County",
+  "state": "TX",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Water came in through the ground floor of the condo during the surge and it has mostly drained. Drywall is wet up about two feet and the carpet needs pulling. We are still living in the unit.",
+  "estimated_loss": 14200,
+  "photo_notes_ref": "FPN-0196",
+  "field_photo_notes": "Photos show drywall wet to about two feet on ground-floor walls, baseboards lifted, and carpet soaked in the front room. Power is on and no structural damage is visible. Mold barrier needed.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "property_address_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0082"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0112",
+  "policy_number": "LM-POL-4820150",
+  "date_filed": "2026-11-11",
+  "property_address": "3015 Maplewood Dr, Sulphur, LA 70663",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Fence is down and siding is torn off, and the workshop roof is gone too. Please assess everything before we move.",
+  "estimated_loss": 44000,
+  "photo_notes_ref": "FPN-0082",
+  "field_photo_notes": "Photos show fence panels down along the rear property line and siding loose on the south wall; detached workshop roof partly lifted. Main house intact.",
+  "inspection_date": "2026-11-15",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0142"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,33 @@
+{
+  "claim_id": "LM-GC-0031",
+  "policy_number": "LM-POL-4820051",
+  "date_filed": "2026-10-28",
+  "property_address": "1428 Ryan St, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Wind pulled most of the roof off during the storm and rain has been pouring into the upstairs bedrooms. We are staying at a hotel for now.",
+  "estimated_loss": 118500,
+  "photo_notes_ref": "FPN-0112",
+  "field_photo_notes": "Photos show open roof decking over the upstairs bedrooms, sky visible from inside, and standing water on the floors below. Not safe to occupy.",
+  "inspection_date": "2026-10-31",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0008",
+        "LM-GC-0119",
+        "LM-GC-0157"
+      ]
+    },
+    "property_address_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0056"
+      ]
+    }
+  },
+  "original_values": {}
+}

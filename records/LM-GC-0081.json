@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0081",
+  "policy_number": "LM-POL-4820102",
+  "date_filed": "2026-10-28",
+  "property_address": "1906 Bayou Rd, Houma, LA 70360",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "Water came inside the trailer during the surge and has not drained. We are at the shelter in Houma with the kids until somebody can look at it.",
+  "estimated_loss": 118400,
+  "photo_notes_ref": "FPN-0127",
+  "field_photo_notes": "Photos show standing water residue across the floors of a single-wide mobile home, subfloor soft near the entry, and no power to the unit. Not habitable.",
+  "inspection_date": "2026-11-01",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

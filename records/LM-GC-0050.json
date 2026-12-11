@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0050",
+  "policy_number": "LM-POL-4820070",
+  "date_filed": "2026-11-08",
+  "property_address": "228 Main St, Bay St. Louis, MS 39520",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Water got into the crawl space during the storm and is still sitting under the house. Smell is bad and we moved in with my sister until it dries out.",
+  "estimated_loss": 11200,
+  "photo_notes_ref": "FPN-0054",
+  "field_photo_notes": "Photos show standing water in the crawl space to about six inches and wet fiberglass insulation hanging from the joists. Floor framing above appears dry and sound.",
+  "inspection_date": "2026-11-12",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0122",
+        "LM-GC-0140"
+      ]
+    }
+  },
+  "original_values": {}
+}

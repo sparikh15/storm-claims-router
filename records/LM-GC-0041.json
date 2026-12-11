@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0041",
+  "policy_number": "LM-POL-4820061",
+  "date_filed": "2026-10-31",
+  "property_address": "1721 Azalea Dr, Daphne, AL 36526",
+  "county": "Baldwin County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Fence / Siding Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Fence blew over in the wind and some siding on the side of the house is cracked. Otherwise the house looks fine from the street.",
+  "estimated_loss": 2900,
+  "photo_notes_ref": "FPN-0076",
+  "field_photo_notes": "Photos show about 20 ft of privacy fence down along the east side and gutter loose at the corner. Siding intact and house weathertight.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "detail_conflict",
+      "reason": "Form says the siding is damaged; photos show it intact."
+    }
+  },
+  "original_values": {}
+}

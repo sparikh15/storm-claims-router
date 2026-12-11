@@ -1,0 +1,33 @@
+{
+  "claim_id": "LM-GC-0078",
+  "policy_number": "LM-POL-4820099",
+  "date_filed": "2026-11-14",
+  "property_address": "2511 Government St, Ocean Springs, MS 39564",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "There is a ceiling stain in the condo and the paint is bubbling. The unit above may have leaked, not sure yet.",
+  "estimated_loss": 15600,
+  "photo_notes_ref": "FPN-0158",
+  "field_photo_notes": "Photos show water spread through the unit with wet walls on two sides and ceiling staining in the main room. Drywall soft to the touch.",
+  "inspection_date": "2026-11-16",
+  "handler_queue": "Routine Repair",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_understates_damage",
+      "reason": "Form describes limited damage; photos show serious or unsafe damage."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0020",
+        "LM-GC-0101",
+        "LM-GC-0148",
+        "LM-GC-0166"
+      ]
+    }
+  },
+  "original_values": {}
+}

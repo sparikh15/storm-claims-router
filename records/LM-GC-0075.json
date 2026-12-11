@@ -1,0 +1,25 @@
+{
+  "claim_id": "LM-GC-0075",
+  "policy_number": "LM-POL-4820096",
+  "date_filed": "2026-11-04",
+  "property_address": "918 Lakeshore Dr, Kenner, LA 70062",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Duplex",
+  "form_damage_type": "Wind Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The back half of the house is gone from the wind and there is nothing left of the rear rooms. Please send help as soon as possible.",
+  "estimated_loss": 3900,
+  "photo_notes_ref": "FPN-0067",
+  "field_photo_notes": "Photos show fence panels down along the back line and two window screens torn. House intact with roof and walls in place.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": "field_photo_notes",
+  "flags": {
+    "form_photo_mismatch": {
+      "type": "form_overstates_damage",
+      "reason": "Form describes severe damage; photos show the home itself intact."
+    }
+  },
+  "original_values": {}
+}

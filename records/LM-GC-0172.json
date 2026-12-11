@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0172",
+  "policy_number": "LM-POL-4820193",
+  "date_filed": "2026-10-29",
+  "property_address": "905 Sunset Ln, Port Arthur, TX 77640",
+  "county": "Jefferson County",
+  "state": "TX",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The roof is leaking into both bedrooms every time it rains and we have buckets all over the floor. We are still sleeping in the house but it is getting worse each night.",
+  "estimated_loss": 47300,
+  "photo_notes_ref": "FPN-0181",
+  "field_photo_notes": "Photos show partial roof loss with a blue tarp over the southeast section, water staining on two bedroom ceilings, and rafters intact. Rooms are livable with the tarp in place. Power is on.",
+  "inspection_date": "2026-11-02",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0017"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0158"
+      ]
+    }
+  },
+  "original_values": {}
+}

@@ -1,0 +1,26 @@
+{
+  "claim_id": "LM-GC-0072",
+  "policy_number": "LM-POL-4820093",
+  "date_filed": "2026-11-08",
+  "property_address": "412 Hwy 90, Bay St. Louis, MS 39520",
+  "county": "Hancock County",
+  "state": "MS",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Interior Water Damage",
+  "form_occupancy_status": "Relocated - with family",
+  "form_damage_description": "Water came up on the bathroom floor during the storm and the floor is soft by the toilet. We have moved in with family for now.",
+  "estimated_loss": 9400,
+  "photo_notes_ref": "FPN-0111",
+  "field_photo_notes": "Photos show soft subfloor at the toilet in the bathroom and some warping in the hall. No roof damage visible on the unit.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0180"
+      ]
+    }
+  },
+  "original_values": {}
+}

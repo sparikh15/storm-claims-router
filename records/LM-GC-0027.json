@@ -1,0 +1,27 @@
+{
+  "claim_id": "LM-GC-0027",
+  "policy_number": "LM-POL-4820047",
+  "date_filed": "2026-11-07",
+  "property_address": "2508 Dunbar Ave, Lake Charles, LA 70601",
+  "county": "Calcasieu Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Unoccupied",
+  "form_damage_description": "About half the roof is gone over the back bedrooms. The house is empty right now since we moved out after the storm.",
+  "estimated_loss": 54300,
+  "photo_notes_ref": "FPN-0102",
+  "field_photo_notes": "Photos show exposed decking and wet insulation over the rear bedrooms where shingles are missing. Front rooms are dry and no collapse was observed.",
+  "inspection_date": "2026-11-11",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0040",
+        "LM-GC-0181"
+      ]
+    }
+  },
+  "original_values": {}
+}

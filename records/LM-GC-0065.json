@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0065",
+  "policy_number": "LM-POL-4820085",
+  "date_filed": "2026-11-02",
+  "property_address": "1290 Scenic Hwy, Pensacola, FL 32507",
+  "county": "Escambia County",
+  "state": "FL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Tree Impact",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "A large limb came down off the oak in the back yard and went through the roof right over the upstairs bedroom. We have a hole in the ceiling and rain got in.",
+  "estimated_loss": 27800,
+  "photo_notes_ref": "FPN-0134",
+  "field_photo_notes": "Photos show a tree limb through the roof decking over the second bedroom with the ceiling below fallen in. Roof is open and the room is not safe to occupy.",
+  "inspection_date": "2026-11-09",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

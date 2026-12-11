@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0016",
+  "policy_number": "LM-POL-4820036",
+  "date_filed": "2026-11-02",
+  "property_address": "1450 Westfield Rd, Mobile, AL 36609",
+  "county": "Mobile County",
+  "state": "AL",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Flood / Water Intrusion",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Water came up over the kitchen floor during the storm and has since gone back down. Floor is damp and the cabinets look swollen at the bottom.",
+  "estimated_loss": 19700,
+  "photo_notes_ref": "FPN-0092",
+  "field_photo_notes": "Photos show wet subfloor in the kitchen with lifted vinyl at the seams and staining on lower cabinet bases. Roof intact, house occupied and livable.",
+  "inspection_date": "2026-11-10",
+  "handler_queue": "Routine Repair",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

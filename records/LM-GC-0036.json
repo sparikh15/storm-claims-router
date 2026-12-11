@@ -1,0 +1,29 @@
+{
+  "claim_id": "LM-GC-0036",
+  "policy_number": "LM-POL-4820056",
+  "date_filed": "2026-11-01",
+  "property_address": "912 Magnolia St, Pascagoula, MS 39567",
+  "county": "Jackson County",
+  "state": "MS",
+  "property_type": "Mobile Home",
+  "form_damage_type": "Roof Damage",
+  "form_occupancy_status": "Unknown",
+  "form_damage_description": "Roof is damaged and there is water everywhere in the back bedroom. Not sure if the house is okay to stay in.",
+  "estimated_loss": 88000,
+  "photo_notes_ref": "FPN-0140",
+  "field_photo_notes": "Photos show roof decking gone over the back bedroom and kitchen, sky visible from inside, ceiling collapsed in two rooms. Not safe to occupy.",
+  "inspection_date": "2026-11-06",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {
+    "occupancy_issue": {
+      "reason": "Occupancy is Unknown on the form."
+    },
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0024"
+      ]
+    }
+  },
+  "original_values": {}
+}

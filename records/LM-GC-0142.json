@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0142",
+  "policy_number": "LM-POL-4820183",
+  "date_filed": "2026-11-01",
+  "property_address": "1156 Barrow St, Golden Meadow, LA 70357",
+  "county": "Lafourche Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Structural Damage",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "The back wall of the house is leaning after the wind and I am worried it will come down. We are staying in the house with the support poles up.",
+  "estimated_loss": 88000,
+  "photo_notes_ref": "FPN-0082",
+  "field_photo_notes": "Photos show rear wall leaning outward, cracked slab edge at the base and temporary bracing installed on the wall. Structure unsafe to enter.",
+  "inspection_date": "2026-11-05",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0112"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0151"
+      ]
+    }
+  },
+  "original_values": {}
+}

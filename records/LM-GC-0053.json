@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0053",
+  "policy_number": "LM-POL-4820073",
+  "date_filed": "2026-11-10",
+  "property_address": "2104 Lakeshore Dr, Kenner, LA 70065",
+  "county": "Jefferson Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Relocated - hotel",
+  "form_damage_description": "Garage and shed are destroyed, the roof of the garage came down onto the car. Main house seems okay from outside but we are at a hotel for now.",
+  "estimated_loss": 158000,
+  "photo_notes_ref": "FPN-0108",
+  "field_photo_notes": "Photos show garage collapsed with roof framing on the ground and shed fully destroyed. Main house appears intact on the exterior, with no visible roof loss.",
+  "inspection_date": "2026-11-13",
+  "handler_queue": "Major Structural",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

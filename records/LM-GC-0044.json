@@ -1,0 +1,20 @@
+{
+  "claim_id": "LM-GC-0044",
+  "policy_number": "LM-POL-4820064",
+  "date_filed": "2026-10-30",
+  "property_address": "911 Grand Caillou Rd, Dulac, LA 70353",
+  "county": "Terrebonne Parish",
+  "state": "LA",
+  "property_type": "Single Family Home",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Relocated - shelter",
+  "form_damage_description": "The whole house was lifted off its blocks and shifted sideways. We are at the shelter now and nobody has been back in since.",
+  "estimated_loss": 128000,
+  "photo_notes_ref": "FPN-0113",
+  "field_photo_notes": "Photos show exterior walls displaced and a section of floor framing exposed. Standing water around the foundation and structure unsafe to enter.",
+  "inspection_date": "2026-11-03",
+  "handler_queue": "Urgent Unlivable",
+  "trusted_source": null,
+  "flags": {},
+  "original_values": {}
+}

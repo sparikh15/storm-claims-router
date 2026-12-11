@@ -1,0 +1,31 @@
+{
+  "claim_id": "LM-GC-0176",
+  "policy_number": "LM-POL-4820197",
+  "date_filed": "2026-11-12",
+  "property_address": "608 Bay Ave, Pensacola, FL 32502",
+  "county": "Escambia County",
+  "state": "FL",
+  "property_type": "Condo Unit",
+  "form_damage_type": "Other",
+  "form_occupancy_status": "Staying in home",
+  "form_damage_description": "Screens on the lanai got torn up and one of the gutters pulled loose from the fascia. Otherwise the condo is fine and we are still living here.",
+  "estimated_loss": 2100,
+  "photo_notes_ref": "FPN-0159",
+  "field_photo_notes": "Photos show torn lanai screens and one gutter hanging loose at the corner, with no damage to the roofline or interior visible from the balcony.",
+  "inspection_date": "2026-11-14",
+  "handler_queue": "Minor Cosmetic",
+  "trusted_source": null,
+  "flags": {
+    "photo_notes_ref_reused": {
+      "other_claim_ids": [
+        "LM-GC-0042"
+      ]
+    },
+    "policy_number_repeated": {
+      "other_claim_ids": [
+        "LM-GC-0162"
+      ]
+    }
+  },
+  "original_values": {}
+}
