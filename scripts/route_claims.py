@@ -32,7 +32,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CLAIMS_CSV = ROOT / "data" / "Liberty Mutual Gulf Coast Hurricane Claims Sample (200 claims).csv"
+CLAIMS_CSV = ROOT / "data" / "hurricane_claims_200.csv"
 PROMPT_FILE = ROOT / "prompts" / "storm_claims_routing_prompt.md"
 RESULTS_DIR = ROOT / "results"
 CACHE_FILE = RESULTS_DIR / "router_responses.jsonl"
@@ -91,7 +91,7 @@ def build_input(claim):
     text = "\n".join(f"{field}: {claim[field].strip()}" for field in INPUT_FIELDS)
     leaked = [q for q in QUEUES if q.lower() in text.lower()]
     if "handler_queue" in text or leaked:
-        sys.exit(f"{claim['claim_id']}: answer key would leak into the input ({leaked}).")
+        raise ValueError(f"{claim['claim_id']}: answer key would leak into the input ({leaked}).")
     return text
 
 
@@ -232,8 +232,11 @@ def main():
     system_prompt = PROMPT_FILE.read_text(encoding="utf-8")
     prompt_version = hashlib.sha256(system_prompt.encode()).hexdigest()[:12]
     claims = load_claims()
-    for claim in claims:
-        build_input(claim)  # check every input for leaks before any call
+    try:
+        for claim in claims:
+            build_input(claim)  # check every input for leaks before any call
+    except ValueError as leak:
+        sys.exit(str(leak))
 
     route(claims, load_api_key(), system_prompt, prompt_version, args.limit)
     write_comparison(claims, prompt_version)

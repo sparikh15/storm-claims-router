@@ -1,7 +1,12 @@
-"""Build one JSON record per claim from the hurricane claims workbook.
+"""Build one JSON record per claim from the 181-claim workbook.
 
-Reads the workbook with Docling and writes records/<claim_id>.json, plus
-records/flagged_claims.json listing every claim with at least one flag.
+Reads data/hurricane_claims_181.xlsx with Docling and writes
+records/<claim_id>.json, plus records/flagged_claims.json listing every claim
+with at least one flag.
+
+This workbook is a separate dataset from data/hurricane_claims_200.csv, which
+the router uses. The two reuse claim IDs, but an ID names a different claim in
+each.
 
 The workbook has a single sheet where each row already holds the claim form,
 its photo notes and its handler queue, so photo notes are taken from the
@@ -25,7 +30,7 @@ from pathlib import Path
 from docling.document_converter import DocumentConverter
 
 ROOT = Path(__file__).resolve().parent.parent
-WORKBOOK = ROOT / "data" / "liberty_mutual_gulf_hurricane_claims_sample_200.xlsx"
+WORKBOOK = ROOT / "data" / "hurricane_claims_181.xlsx"
 RECORDS_DIR = ROOT / "records"
 FLAGGED_LIST = RECORDS_DIR / "flagged_claims.json"
 EXPECTED_COUNT = 181

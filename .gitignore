@@ -27,8 +27,17 @@ htmlcov/
 .env.*
 !.env.example
 
-# Editors and OS
+# Editors, OS and local tool settings
 .vscode/
 .idea/
+.claude/
 .DS_Store
+*.swp
 ~$*
+
+# Run logs
+*.log
+
+# Web app
+node_modules/
+web/dist/
