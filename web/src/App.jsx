@@ -9,12 +9,24 @@ const QUEUE_STYLE = {
 
 const FILTERS = [
   { id: "all", label: "All" },
+  { id: "risk", label: "At risk" },
   { id: "mismatch", label: "Mismatches" },
   { id: "pending", label: "Not routed" },
 ];
 
 function isMismatch(claim) {
   return Boolean(claim.router) && claim.router.routers_queue !== claim.handler_queue;
+}
+
+const UNSAFE_WORDING = /\b(unsafe|not safe|not habitable|uninhabitable|not livable|no habitable)\b/i;
+
+// The family says they are still living in a home that the photo notes call
+// unsafe, or that the router sent to Urgent Unlivable.
+function familyAtRisk(claim) {
+  if (claim.form_occupancy_status !== "Staying in home") return null;
+  if (UNSAFE_WORDING.test(claim.field_photo_notes)) return "the photo notes describe it as unsafe or unlivable";
+  if (claim.router?.routers_queue === "Urgent Unlivable") return "the router placed it in Urgent Unlivable";
+  return null;
 }
 
 function formatMoney(value) {
@@ -100,11 +112,23 @@ export default function App() {
   const counts = useMemo(() => {
     const routed = claims.filter((c) => c.router);
     const mismatches = routed.filter(isMismatch).length;
-    return { total: claims.length, routed: routed.length, mismatches, matches: routed.length - mismatches };
+    return {
+      total: claims.length,
+      routed: routed.length,
+      mismatches,
+      matches: routed.length - mismatches,
+      atRisk: claims.filter(familyAtRisk).length,
+    };
   }, [claims]);
 
   const visible = claims.filter((c) =>
-    filter === "mismatch" ? isMismatch(c) : filter === "pending" ? !c.router : true,
+    filter === "mismatch"
+      ? isMismatch(c)
+      : filter === "risk"
+        ? familyAtRisk(c)
+        : filter === "pending"
+          ? !c.router
+          : true,
   );
 
   if (loadError) return <div className="page-message error">{loadError}</div>;
@@ -120,6 +144,7 @@ export default function App() {
           </p>
         </div>
         <div className="stats" aria-live="polite">
+          <Stat label="Families at risk" value={counts.atRisk} tone={counts.atRisk ? "risk" : ""} />
           <Stat label="Routed" value={`${counts.routed} / ${counts.total}`} />
           <Stat label="Match handler" value={counts.matches} />
           <Stat label="Mismatch" value={counts.mismatches} tone={counts.mismatches ? "bad" : ""} />
@@ -161,7 +186,10 @@ export default function App() {
                 >
                   <span className="claim-item-top">
                     <span className="claim-id">{claim.claim_id}</span>
-                    {isMismatch(claim) && <span className="flag">Mismatch</span>}
+                    <span className="flags">
+                      {familyAtRisk(claim) && <span className="flag flag-risk">At risk</span>}
+                      {isMismatch(claim) && <span className="flag">Mismatch</span>}
+                    </span>
                   </span>
                   <span className="claim-meta">
                     {claim.property_type} · {claim.property_address.split(",").slice(-2, -1)[0]?.trim()}
@@ -213,6 +241,7 @@ function Stat({ label, value, tone = "" }) {
 function ClaimDetail({ claim, routing, error, onRetry }) {
   const router = claim.router;
   const mismatch = isMismatch(claim);
+  const atRisk = familyAtRisk(claim);
 
   return (
     <article>
@@ -222,6 +251,12 @@ function ClaimDetail({ claim, routing, error, onRetry }) {
           {claim.property_address} · {claim.property_type} · filed {claim.date_filed}
         </p>
       </header>
+
+      {atRisk && (
+        <div className="banner banner-risk" role="alert">
+          Family at risk: the form says the family is staying in this home, but {atRisk}.
+        </div>
+      )}
 
       {router && (
         <div className={`banner ${mismatch ? "banner-bad" : "banner-good"}`} role="status">

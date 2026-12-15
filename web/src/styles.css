@@ -9,6 +9,8 @@
   --bad-bg: #fef3f2;
   --good: #067647;
   --good-bg: #ecfdf3;
+  --risk: #7a2e0e;
+  --risk-bg: #fff4ed;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--text);
   background: var(--bg);
@@ -102,6 +104,10 @@ code {
   color: var(--bad);
 }
 
+.stat-risk .stat-value {
+  color: var(--risk);
+}
+
 .button {
   border: 1px solid var(--accent);
   background: var(--accent);
@@ -135,7 +141,7 @@ code {
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 330px 1fr;
 }
 
 .sidebar {
@@ -146,6 +152,7 @@ code {
 
 .filters {
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
   padding: 12px;
   border-bottom: 1px solid var(--border);
@@ -155,7 +162,8 @@ code {
 }
 
 .filter {
-  flex: 1;
+  flex: 1 1 auto;
+  white-space: nowrap;
   border: 1px solid var(--border);
   background: var(--surface);
   border-radius: 6px;
@@ -217,6 +225,11 @@ code {
   color: var(--muted);
 }
 
+.flags {
+  display: flex;
+  gap: 4px;
+}
+
 .flag {
   font-size: 0.6875rem;
   font-weight: 700;
@@ -227,6 +240,12 @@ code {
   border: 1px solid #fecdca;
   border-radius: 4px;
   padding: 1px 6px;
+}
+
+.flag-risk {
+  color: #fff;
+  background: var(--risk);
+  border-color: var(--risk);
 }
 
 .empty {
@@ -301,6 +320,13 @@ code {
   color: var(--bad);
   background: var(--bad-bg);
   border: 1px solid #fecdca;
+}
+
+.banner-risk {
+  color: var(--risk);
+  background: var(--risk-bg);
+  border: 1px solid #f9dbaf;
+  font-weight: 600;
 }
 
 .banner-good {

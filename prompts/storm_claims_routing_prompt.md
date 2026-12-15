@@ -12,7 +12,7 @@ The queues are listed from most urgent to least urgent.
 
 | Queue | Meaning | Boundary against the neighbouring queue |
 |---|---|---|
-| Urgent Unlivable | The damage is so big, or the place so unsafe, that the family has to move out. Examples: the roof is gone or open to the sky over living space, floodwater is standing in the living area, the home has collapsed or come off its foundation, or the notes say "not safe to occupy", "unsafe to enter" or "not habitable". | If the photo notes say the home is unsafe or not habitable, it is Urgent Unlivable, not Major Structural, even when the damage is also structural. |
+| Urgent Unlivable | The damage is so big, or the place so unsafe, that the family has to move out. Examples: the roof is gone or open to the sky over living space, floodwater is standing in the living area, the home has collapsed or come off its foundation, the home has lost basic services (see below), or the notes say "not safe to occupy", "unsafe to enter" or "not habitable". | If the photo notes say the home is unsafe or not habitable, it is Urgent Unlivable, not Major Structural, even when the damage is also structural. |
 | Major Structural | A part that holds the home up or closes it in is damaged, but the photo notes do not show that the family has to move out. This covers roof decking or rafters, wall framing, the foundation, and subfloor or floor framing. | Damage to the structure itself is Major Structural, not Routine Repair. If the home is also unsafe or open to the sky over living space, see Urgent Unlivable. |
 | Routine Repair | The home is livable and its structure is sound, but something needs a proper repair. Examples: a contained leak, a ceiling stain, wet drywall or carpet, a patch of missing shingles, a broken window, or damage limited to a garage or shed. | If water got inside, or the roof needs repair to keep water out, it is Routine Repair, not Minor Cosmetic. If decking, framing, foundation or subfloor is damaged, see Major Structural. |
 | Minor Cosmetic | Only outside or surface items are damaged, the home is intact, and no water got in. Examples: fence panels, gutters, loose siding, skirting, window screens, or a few lifted shingles at the roof edge. | If there is any leak, interior water or damage that needs more than a surface fix, see Routine Repair. |
@@ -27,6 +27,12 @@ The photo notes win over the claim form, in both directions.
 - **Alarming form, mild photos:** if the form says "the house is destroyed" but the photo notes show only a fence down and the house intact, choose Minor Cosmetic.
 
 `form_occupancy_status` does not decide the queue by itself. A family may still be staying in an unsafe home, or may have left a livable one. An empty home is not proof that it is unlivable.
+
+## When the home has lost basic services
+
+A family cannot live in a home without basic services, even when the home itself is dry and undamaged. If the photo notes say the home or its building has no power, no safe or running water, or no working water pumps or sewer, choose Urgent Unlivable. This includes a flat or condo whose building has lost these services.
+
+This rule does not apply when the photo notes say the services are on or have been restored.
 
 ## When evidence is thin
 
